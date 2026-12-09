@@ -38,7 +38,9 @@ export default function EntityToursPage() {
   const name = page ? page.name : ''
   const path = page ? page.path : ''
   const title = page ? t('tours.listMetaTitle', { name }) : ''
-  const description = page ? t('tours.listMetaDescription', { name }) : ''
+  // Georgian entities keep the Georgia wording; Armenia/Azerbaijan places say the Caucasus.
+  const suffix = page && page.country !== 'georgia' ? 'Caucasus' : ''
+  const description = page ? t(`tours.listMetaDescription${suffix}`, { name }) : ''
 
   const jsonLd = useMemo(() => {
     if (!page || !matches.length) return null
@@ -86,7 +88,7 @@ export default function EntityToursPage() {
       <HeroSection className="hero--compact" image="/images/files/georgia-tour-01.jpg" title={t('tours.entityToursCta', { name })} />
       <section className="page-items entity-tours-header">
         <FadeUp>
-          <p className="entity-tours-intro">{t('tours.listIntro', { name })}</p>
+          <p className="entity-tours-intro">{t(`tours.listIntro${suffix}`, { name })}</p>
         </FadeUp>
       </section>
       <section className="tour-listing" aria-label={t('tours.entityToursCta', { name })}>

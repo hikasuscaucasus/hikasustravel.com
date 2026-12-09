@@ -21,7 +21,7 @@
 // Node build scripts (prerender.js / generate-sitemap.js), where extensionless
 // ESM specifiers do not resolve. Vite resolves the extension too.
 import { tours } from './tours.js'
-import { regions, cities, sites } from './places.js'
+import { regions, cities, sites, countryOf } from './places.js'
 
 export const ENTITY_TOURS = {
   'city|akhaltsikhe': ['6-day-georgia-private-tour-highlights-from-tbilisi', 'georgia-grand-tour-9-days-from-tbilisi-to-batumi', '16-day-caucasus-tour', '13-day-azerbaijan-georgia-tour', '13-day-georgia-armenia-tour'],
@@ -176,6 +176,21 @@ export function toursForEntity(type, slug) {
   return list.map((s) => tours.find((t) => t.slug === s)).filter(Boolean)
 }
 
+// The country an entity sits in (a region/city by its own record; a site by its parent,
+// climbing through site-in-site nesting). Drives the intro/meta wording: a Georgian
+// entity says Georgia, anything else says the Caucasus. Sites nested under a
+// parent that has no record fall back to their own country, then Georgia.
+const countryOfEntity = (type, slug, hops = 0) => {
+  if (type === 'region') return countryOf(regions.find((r) => r.slug === slug))
+  if (type === 'city') return countryOf(cities.find((c) => c.slug === slug))
+  const site = sites.find((x) => x.slug === slug)
+  if (!site || hops > 4) return countryOf(null)
+  if (site.parentType === 'city') return countryOf(cities.find((c) => c.slug === site.parent))
+  if (site.parentType === 'region') return countryOf(regions.find((r) => r.slug === site.parent))
+  if (site.parentType === 'site') return countryOfEntity('site', site.parent, hops + 1)
+  return countryOf(site)
+}
+
 // Registry of the generated listing pages — consumed by the route lookup,
 // prerender.js and generate-sitemap.js.
 export const entityTourPages = Object.entries(ENTITY_TOURS).map(([key, tourSlugs]) => {
@@ -184,6 +199,7 @@ export const entityTourPages = Object.entries(ENTITY_TOURS).map(([key, tourSlugs
     type,
     slug,
     name: ENTITY_NAME[`${type}:${slug}`] || slug,
+    country: countryOfEntity(type, slug),
     listingSlug: `${slug}-tours`,
     path: `tours/${slug}-tours`,
     tourSlugs,

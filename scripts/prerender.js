@@ -1158,7 +1158,7 @@ for (const lang of LANGS) {
   const ui = loadUi(lang)
   for (const ep of entityTourPages) {
     const title = interp(ui['tours.listMetaTitle'], ep.name)
-    const description = interp(ui['tours.listMetaDescription'], ep.name)
+    const description = interp(ui[ep.country !== 'georgia' ? 'tours.listMetaDescriptionCaucasus' : 'tours.listMetaDescription'], ep.name)
     const canonical = `${SITE_URL}/${lang}/${ep.path}`
     const filePath = join(DIST, lang, ep.path, 'index.html')
     writeHtml(filePath, lang, {
