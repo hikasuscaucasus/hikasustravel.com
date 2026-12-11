@@ -95,7 +95,7 @@ const page = (id, path, country, type, tier, factCategories, factIds, extra = {}
 // `tour:<slug>` / `data:<file>` for content that lives elsewhere.
 export const pages = [
   // ---- Tier A: highly volatile (title carries the year, visible review date)
-  page('borderCrossingsOverview', '/georgia/border-crossings', 'georgia', 'border-guide', A, ['border status', 'rail', 'insurance', 'permits'], ['azLandEntry', 'azGeRail', 'geInsurance', 'amBorders'], { yearInTitle: true, visibleReviewed: true }),
+  page('borderCrossingsOverview', '/georgia/border-crossings', 'georgia', 'border-guide', A, ['border status', 'rail', 'insurance', 'permits'], ['azLandEntry', 'azGeRail', 'geInsurance', 'amBorders'], { yearInTitle: false, visibleReviewed: true, lastVerified: '2026-12-11', lastChanged: '2026-12-11' }),
   page('armeniaBorderCrossings', '/armenia/border-crossings', 'armenia', 'border-guide', A, ['border status', 'rail', 'visa'], ['amBorders', 'amVisa'], { yearInTitle: true, visibleReviewed: true }),
   page('azerbaijanBorderCrossings', '/azerbaijan/border-crossings', 'azerbaijan', 'border-guide', A, ['border status', 'rail', 'e-Visa', 'Nakhchivan access'], ['azLandEntry', 'azGeRail', 'azEvisa'], { yearInTitle: true, visibleReviewed: true }),
   page('visaGuide', '/georgia-visa-entry-requirements', 'georgia', 'visa-guide', A, ['visa-free list', 'e-Visa', 'insurance', 'passport validity'], ['geVisa', 'geInsurance'], { yearInTitle: true, visibleReviewed: true }),

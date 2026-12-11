@@ -75,8 +75,10 @@ maximum interval, not a reason to wait.
 
 ## What gets a year in the title
 
-Pages whose whole purpose is current rules: the three border-crossing guides
-and the three visa and entry guides. URLs stay stable; only the title carries
+Pages whose whole purpose is current rules: the Armenia and Azerbaijan
+border-crossing guides and the three visa and entry guides. The Georgia
+border-crossing guide dropped its year on 2026-12-11 at the owner's request;
+its visible "Last updated" date carries the freshness instead. URLs stay stable; only the title carries
 the year. Evergreen pages (About pages, attractions, culture articles) never
 get a year; their practical sections are audited instead.
 
