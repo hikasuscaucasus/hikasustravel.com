@@ -167,10 +167,13 @@
     "amenities": ["Wi-Fi gratuito", "Piscina cubierta", "Spa y sauna", "Dos restaurantes", "Gimnasio", "Aparcamiento gratuito"],
     "locationHighlights": ["En la calle Shavteli, en el casco antiguo histórico", "A poca distancia de los baños de azufre y la fortaleza de Narikala", "Terraza en la azotea con vistas al viejo Tiflis"],
     "imageAlts": [
-      "Entrada y fachada del Ambassadori Tbilisi Hotel en el centro de la ciudad, Georgia",
-      "Vestíbulo del Ambassadori Tbilisi Hotel con lámpara de araña y suelo de mármol",
-      "Elegante habitación clásica del Ambassadori Tbilisi Hotel",
-      "Salón de una suite del Ambassadori Tbilisi Hotel con vistas a la ciudad"
+      "Fachada y entrada del Ambassadori Tbilisi Hotel en la calle Shavteli, Tiflis, Georgia",
+      "Vestíbulo del Ambassadori Tbilisi Hotel en Tiflis, Georgia",
+      "Habitación del Ambassadori Tbilisi Hotel en Tiflis, Georgia",
+      "Baño de la habitación del Ambassadori Tbilisi Hotel en Tiflis, Georgia",
+      "Piscina interior del Ambassadori Tbilisi Hotel en Tiflis, Georgia",
+      "Sauna del Ambassadori Tbilisi Hotel en Tiflis, Georgia",
+      "Gimnasio del Ambassadori Tbilisi Hotel en Tiflis, Georgia"
     ]
   },
   "Marxal Resort & Spa": {

@@ -199,11 +199,15 @@ const hotelData = {
   // public hotel information.
   'Ambassadori': {
     images: [
-      { src: '/images/hotels/ambassadori.jpg', alt: 'Ambassadori Tbilisi Hotel grand entrance and facade in the city centre, Georgia', category: 'Exterior' },
-      { src: '/images/hotels/ambassadori-2.jpg', alt: 'Ambassadori Tbilisi Hotel lobby with chandelier and marble floor', category: 'Lobby' },
-      { src: '/images/hotels/ambassadori-3.jpg', alt: 'Ambassadori Tbilisi Hotel elegant classic guest room', category: 'Room' },
-      { src: '/images/hotels/ambassadori-4.jpg', alt: 'Ambassadori Tbilisi Hotel suite living room with city views', category: 'Suite living room' },
+      { src: '/images/hotels/ambassadori-exterior.webp', alt: 'Ambassadori Tbilisi Hotel facade and entrance on Shavteli Street, Tbilisi, Georgia', category: 'Exterior' },
+      { src: '/images/hotels/ambassadori-lobby.webp', alt: 'Ambassadori Tbilisi Hotel lobby in Tbilisi, Georgia', category: 'Lobby' },
+      { src: '/images/hotels/ambassadori-room.webp', alt: 'Guest room at Ambassadori Tbilisi Hotel in Tbilisi, Georgia', category: 'Room' },
+      { src: '/images/hotels/ambassadori-bathroom.webp', alt: 'Guest bathroom at Ambassadori Tbilisi Hotel in Tbilisi, Georgia', category: 'Bathroom' },
+      { src: '/images/hotels/ambassadori-pool.webp', alt: 'Indoor swimming pool at Ambassadori Tbilisi Hotel in Tbilisi, Georgia', category: 'Indoor pool' },
+      { src: '/images/hotels/ambassadori-sauna.webp', alt: 'Sauna at Ambassadori Tbilisi Hotel in Tbilisi, Georgia', category: 'Sauna' },
+      { src: '/images/hotels/ambassadori-gym.webp', alt: 'Fitness center at Ambassadori Tbilisi Hotel in Tbilisi, Georgia', category: 'Fitness center' },
     ],
+
     stars: 5,
     description: 'A polished five-star retreat on historic Shavteli Street, right in the heart of Tbilisi\'s Old Town. Ambassadori pairs elegant, spacious rooms with a full spa and indoor pool, two restaurants and a rooftop terrace — a refined, central base within easy walking distance of the sulfur baths, Narikala Fortress and the city\'s landmarks.',
     amenities: [

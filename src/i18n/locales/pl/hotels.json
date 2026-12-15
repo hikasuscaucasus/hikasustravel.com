@@ -167,10 +167,13 @@
     "amenities": ["Bezpłatne Wi-Fi", "Basen kryty", "Spa i sauna", "Dwie restauracje", "Siłownia", "Bezpłatny parking"],
     "locationHighlights": ["Przy ulicy Szawteli na historycznym Starym Mieście", "Spacerem do łaźni siarkowych i twierdzy Narikala", "Taras na dachu z widokiem na stare Tbilisi"],
     "imageAlts": [
-      "Wejście i fasada hotelu Ambassadori Tbilisi Hotel w centrum miasta, Gruzja",
-      "Lobby hotelu Ambassadori Tbilisi Hotel z żyrandolem i marmurową podłogą",
-      "Elegancki klasyczny pokój gościnny w hotelu Ambassadori Tbilisi Hotel",
-      "Salon apartamentu w hotelu Ambassadori Tbilisi Hotel z widokiem na miasto"
+      "Fasada i wejście hotelu Ambassadori Tbilisi Hotel przy ulicy Shavteli, Tbilisi, Gruzja",
+      "Lobby hotelu Ambassadori Tbilisi Hotel w Tbilisi, Gruzja",
+      "Pokój gościnny w Ambassadori Tbilisi Hotel w Tbilisi, Gruzja",
+      "Łazienka w Ambassadori Tbilisi Hotel w Tbilisi, Gruzja",
+      "Basen kryty w Ambassadori Tbilisi Hotel w Tbilisi, Gruzja",
+      "Sauna w Ambassadori Tbilisi Hotel w Tbilisi, Gruzja",
+      "Siłownia w Ambassadori Tbilisi Hotel w Tbilisi, Gruzja"
     ]
   },
   "Marxal Resort & Spa": {

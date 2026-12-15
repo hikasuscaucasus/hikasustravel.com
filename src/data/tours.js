@@ -4093,7 +4093,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (2 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -4765,7 +4765,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (2 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -5317,7 +5317,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (3 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -6395,7 +6395,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (3 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       }
@@ -7721,7 +7721,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (4 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -8967,7 +8967,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (4 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -10338,7 +10338,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (3 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -11330,7 +11330,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (3 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -12505,7 +12505,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (4 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -13630,7 +13630,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (3 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -14879,7 +14879,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (2 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -16528,7 +16528,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (3 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -17882,7 +17882,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (3 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -19133,7 +19133,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (4 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -20906,7 +20906,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (5 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -22386,7 +22386,7 @@ export const tours = [
       }
     ],
     "accommodations": [
-      { "city": "Tbilisi (4 nights)", "luxury": "Rooms Hotel Tbilisi", "midRange": "Ibis Styles Tbilisi Center", "economy": "Ginger Hotel" },
+      { "city": "Tbilisi (4 nights)", "luxury": "Ambassadori", "midRange": "Ibis Styles Tbilisi Center", "economy": "Ginger Hotel" },
       { "city": "Kazbegi (1 night)", "luxury": "Rooms Hotel Kazbegi", "midRange": "Northgate", "economy": "Hotel Horizon" },
       { "city": "Telavi (1 night)", "luxury": "Tsinandali Estate, A Radisson Collection Hotel", "midRange": "Park Hotel Tsinandali", "economy": "Hotel & Wine Cellar ARGE" },
       { "city": "Yerevan (3 nights)", "luxury": "DoubleTree by Hilton", "midRange": "Yerevan Place", "economy": "Ani Central Inn" }
@@ -24006,7 +24006,7 @@ export const tours = [
       { "city": "Baku (3 nights)", "luxury": "Sheraton Baku Intourist, Boutique 19 Hotel", "midRange": "Radisson Hotel Baku, Mövenpick Hotel Winter Park Baku", "economy": "Shah Palace Hotel, Midway Park Hotel" },
       { "city": "Sheki (1 night)", "luxury": "Marxal Resort & Spa", "midRange": "Sheki Palace, Macara", "economy": "Karavansaray, Old Town Sheki" },
       { "city": "Telavi (2 nights)", "luxury": "Tsinandali Estate, A Radisson Collection Hotel", "midRange": "Park Hotel Tsinandali", "economy": "Hotel & Wine Cellar ARGE" },
-      { "city": "Tbilisi (3 nights)", "luxury": "Rooms Hotel Tbilisi", "midRange": "Ibis Styles Tbilisi Center", "economy": "Ginger Hotel" },
+      { "city": "Tbilisi (3 nights)", "luxury": "Ambassadori", "midRange": "Ibis Styles Tbilisi Center", "economy": "Ginger Hotel" },
       { "city": "Kazbegi (1 night)", "luxury": "Rooms Hotel Kazbegi", "midRange": "Northgate", "economy": "Hotel Horizon" },
       { "city": "Yerevan (3 nights)", "luxury": "DoubleTree by Hilton Yerevan City Centre", "midRange": "Yerevan Place", "economy": "Ani Central Inn" }
     ],
@@ -25173,7 +25173,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (4 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -26563,7 +26563,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (4 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },
@@ -27609,7 +27609,7 @@ export const tours = [
     "accommodations": [
       {
         "city": "Tbilisi (5 nights)",
-        "luxury": "Rooms Hotel Tbilisi",
+        "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
       },

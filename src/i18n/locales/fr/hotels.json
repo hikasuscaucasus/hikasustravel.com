@@ -167,10 +167,13 @@
     "amenities": ["Wi-Fi gratuit", "Piscine intérieure", "Spa & sauna", "Deux restaurants", "Salle de sport", "Parking gratuit"],
     "locationHighlights": ["Sur la rue Chavteli, dans la vieille ville historique", "À pied des bains de soufre et de la forteresse de Narikala", "Terrasse sur le toit dominant le vieux Tbilissi"],
     "imageAlts": [
-      "Entrée et façade de l'Ambassadori Tbilisi Hotel dans le centre-ville, Géorgie",
-      "Hall de l'Ambassadori Tbilisi Hotel avec lustre et sol en marbre",
-      "Chambre classique élégante de l'Ambassadori Tbilisi Hotel",
-      "Salon d'une suite de l'Ambassadori Tbilisi Hotel avec vue sur la ville"
+      "Façade et entrée de l’Ambassadori Tbilisi Hotel rue Chavteli, Tbilissi, Géorgie",
+      "Hall de l’Ambassadori Tbilisi Hotel à Tbilissi, Géorgie",
+      "Chambre de l’Ambassadori Tbilisi Hotel à Tbilissi, Géorgie",
+      "Salle de bains de l’Ambassadori Tbilisi Hotel à Tbilissi, Géorgie",
+      "Piscine intérieure de l’Ambassadori Tbilisi Hotel à Tbilissi, Géorgie",
+      "Sauna de l’Ambassadori Tbilisi Hotel à Tbilissi, Géorgie",
+      "Salle de fitness de l’Ambassadori Tbilisi Hotel à Tbilissi, Géorgie"
     ]
   },
   "Marxal Resort & Spa": {
