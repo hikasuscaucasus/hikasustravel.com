@@ -1250,8 +1250,8 @@ export const tours = [
         "content": "<p>This morning you leave Azerbaijan, but not before a stop at Sheki Bazaar, a lively local market filled with fresh produce, spices, traditional sweets and everyday local life. From there it's a short drive from Sheki to the Balakan–Lagodekhi crossing, the main land border between Azerbaijan and Georgia in this part of the country. The crossing itself is on foot: you'll clear Azerbaijani exit control, walk through the neutral zone — a paved stretch of around 300 metres, entirely manageable with wheeled suitcases, though there's no porter service, so you carry your own bags — and then clear Georgian entry control on the other side. Allow extra time for the crossing: queues and processing times vary. Your Georgian guide and driver will be waiting just past the checkpoint. From there you continue into Kakheti to a local winery for lunch and a tasting of the local wine, before settling into Telavi, the heart of the wine region, for the first of two nights.</p><ul><li>Visit Sheki Bazaar;</li><li>Cross the Azerbaijan–Georgia border at Lagodekhi (on foot, about 300 metres);</li><li>Meet your Georgian guide and driver;</li><li>Lunch and wine tasting at a local winery;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 3.5 hours</li></ul>"
       },
       {
-        "title": "Day 6: Telavi – Batonistsikhe – Tsinandali – Lunch and Wine Tasting at the Winery – Telavi",
-        "content": "<p>The day starts with a walk through Telavi — the old town, the giant 900-year-old plane tree, and the Batonistsikhe castle, the former royal residence of the kings of Kakheti. Then out to the Tsinandali estate, the 19th-century home and gardens of Prince Alexander Chavchavadze, before a stop at a local winery for lunch and a tasting, with the chance to get hands-on with a qvevri — the buried clay vessel Georgians have fermented wine in for millennia. Back to Telavi for the night.</p><ul><li>Walk through Telavi and see the 900-year-old plane tree;</li><li>Visit Batonistsikhe Castle;</li><li>Visit Tsinandali Estate;</li><li>Lunch and wine tasting at a local winery;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 7-8 hours</li><li><strong>Driving duration:</strong> 1.5 hours</li></ul>"
+        "title": "Day 6: Telavi – Batonistsikhe – Tsinandali – Local Winery – Telavi",
+        "content": "<p>The morning starts with a walk through the old center of Telavi, past the giant plane tree said to be some 900 years old, to Batonistsikhe, the 18th-century palace and fortress of King Erekle II. Then you drive to Tsinandali, the estate of Prince Alexander Chavchavadze, and visit the house museum, the old wine cellar and the English-style park.</p><p>In the early afternoon you arrive at a local winery in a Kakheti village for two hands-on classes. First you bake shoti, the long Georgian bread, pressing the dough onto the hot inside wall of the tone, the round clay oven. Then you make churchkhela, Georgia’s best-known sweet: walnuts threaded on a string, dipped in thickened grape juice and hung up to dry. Lunch follows at the table, with your warm bread, Kakhetian dishes and a tasting of the winery’s qvevri wines and chacha.</p><ul><li>Walk through Telavi and visit Batonistsikhe, the royal palace of King Erekle II;</li><li>Visit the house museum and park of Tsinandali;</li><li>Bake shoti bread in the tone oven and make churchkhela at a local winery;</li><li>Lunch with wine and chacha tasting;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 1 hour</li></ul>"
       },
       {
         "title": "Day 7: Telavi – Sighnaghi – Bodbe – Tbilisi",
@@ -1309,6 +1309,7 @@ export const tours = [
       "3 lunches (Days 5, 6 and 8);",
       "2 dinners (Days 2 and 10);",
       "2 wine tastings in Kakheti (Days 5 and 6);",
+      "Bread baking and churchkhela masterclass, followed by lunch with wine tasting at a local winery (Day 6);",
       "Visa for Azerbaijan;",
       "Still water."
     ],
@@ -1986,7 +1987,7 @@ export const tours = [
     },
     "tourFormTitle": "11-Day Caucasus Group Tour: Azerbaijan and Georgia",
     "groupDates": familyGroupDates('az-ge'),
-    "pricePerPerson": "2295",
+    "pricePerPerson": "2395",
     "singleSupplement": "535"
   },
   {
@@ -2077,8 +2078,8 @@ export const tours = [
         "content": "<p>You'll be met at Tbilisi Shota Rustaveli International Airport by your Georgian guide and driver and transferred east to Telavi, the main town of Kakheti, Georgia's wine region — a drive of around two hours. Check-in is from 14:00. The rest of the day is free. Overnight stay in Telavi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to Telavi and hotel check-in;</li><li>Free time in Telavi;</li><li>Overnight stay in Telavi.</li><li><strong>Driving duration:</strong> 2 hours</li></ul>"
       },
       {
-        "title": "Day 2: Telavi – Batonistsikhe – Tsinandali – Lunch and Wine Tasting at the Winery – Telavi",
-        "content": "<p>The day starts with a walk through Telavi — the old town, the giant 900-year-old plane tree, and the Batonistsikhe castle, the former royal residence of the kings of Kakheti. Then out to the Tsinandali estate, the 19th-century home and gardens of Prince Alexander Chavchavadze, before a stop at a local winery for lunch and a tasting, with the chance to get hands-on with a qvevri — the buried clay vessel Georgians have fermented wine in for millennia. Back to Telavi for the night.</p><ul><li>Walk through Telavi and see the 900-year-old plane tree;</li><li>Visit Batonistsikhe Castle;</li><li>Visit Tsinandali Estate;</li><li>Lunch and wine tasting at a local winery;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 7-8 hours</li><li><strong>Driving duration:</strong> 1.5 hours</li></ul>"
+        "title": "Day 2: Telavi – Batonistsikhe – Tsinandali – Local Winery – Telavi",
+        "content": "<p>The morning starts with a walk through the old center of Telavi, past the giant plane tree said to be some 900 years old, to Batonistsikhe, the 18th-century palace and fortress of King Erekle II. Then you drive to Tsinandali, the estate of Prince Alexander Chavchavadze, and visit the house museum, the old wine cellar and the English-style park.</p><p>In the early afternoon you arrive at a local winery in a Kakheti village for two hands-on classes. First you bake shoti, the long Georgian bread, pressing the dough onto the hot inside wall of the tone, the round clay oven. Then you make churchkhela, Georgia’s best-known sweet: walnuts threaded on a string, dipped in thickened grape juice and hung up to dry. Lunch follows at the table, with your warm bread, Kakhetian dishes and a tasting of the winery’s qvevri wines and chacha.</p><ul><li>Walk through Telavi and visit Batonistsikhe, the royal palace of King Erekle II;</li><li>Visit the house museum and park of Tsinandali;</li><li>Bake shoti bread in the tone oven and make churchkhela at a local winery;</li><li>Lunch with wine and chacha tasting;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 1 hour</li></ul>"
       },
       {
         "title": "Day 3: Telavi – Sighnaghi – Bodbe – Tbilisi",
@@ -2147,6 +2148,7 @@ export const tours = [
       "4 lunches (Days 2, 4, 8 and 9);",
       "2 dinners (Days 6 and 10, with a farewell dinner in Yerevan);",
       "1 wine tasting in Kakheti (Day 2);",
+      "Bread baking and churchkhela masterclass, followed by lunch with wine tasting at a local winery (Day 2);",
       "Still water."
     ],
     "notIncluded": [
@@ -2884,7 +2886,7 @@ export const tours = [
     },
     "tourFormTitle": "11-Day Caucasus Group Tour: Georgia and Armenia",
     "groupDates": familyGroupDates('ge-am'),
-    "pricePerPerson": "2195",
+    "pricePerPerson": "2295",
     "singleSupplement": "495"
   },
   {
