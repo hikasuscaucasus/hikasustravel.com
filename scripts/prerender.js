@@ -534,6 +534,30 @@ const blogArticles = [
     tags: ['azerbaijan','itinerary','travel-guide','planning','culture'],
     keywords: "Azerbaijan in 7 days, 7 days in Azerbaijan, Azerbaijan 7 day itinerary, one week in Azerbaijan, Azerbaijan itinerary 7 days, Baku Sheki Gabala itinerary, one week Azerbaijan itinerary, Azerbaijan road trip 7 days",
   },
+  {
+    slug: 'is-the-caucasus-safe-to-visit-2027',
+    titleKey: 'blog.article15.title',
+    descKey: 'blog.article15.desc',
+    title: "Is the Caucasus Safe to Visit in 2027? Georgia, Armenia and Azerbaijan",
+    seoTitle: "Is the Caucasus Safe in 2027? Georgia, Armenia, Azerbaijan | Hikasus",
+    excerpt: "Is the Caucasus safe in 2027? What official advice says for Georgia, Armenia and Azerbaijan, which areas to avoid, everyday risks and practical safety tips.",
+    metaDescription: "Is the Caucasus safe in 2027? What official advice says for Georgia, Armenia and Azerbaijan, which areas to avoid, everyday risks and practical safety tips.",
+    heroImage: '/images/files/gergeti-trinity-church-kazbegi-georgia-1200.webp',
+    ogImage: '/images/files/gergeti-trinity-church-kazbegi-georgia-og.jpg',
+    ogImageWidth: 1200,
+    ogImageHeight: 630,
+    ogImageAlt: {
+      "en": "Gergeti Trinity Church on its ridge above Stepantsminda with the snow-covered slopes of Mount Kazbek behind, Kazbegi, Georgia",
+      "de": "Die Gergeti-Dreifaltigkeitskirche auf ihrem Bergrücken über Stepanzminda, dahinter die schneebedeckten Hänge des Kasbek, Kasbegi, Georgien",
+      "fr": "L'église de la Trinité de Guerguéti sur sa crête au-dessus de Stepantsminda, avec les pentes enneigées du mont Kazbek en arrière-plan, Kazbegi, Géorgie",
+      "es": "La iglesia de la Trinidad de Gergeti sobre su cresta encima de Stepantsminda, con las laderas nevadas del monte Kazbek al fondo, Kazbegi, Georgia",
+      "nl": "De Drievuldigheidskerk van Gergeti op haar bergrug boven Stepantsminda, met de besneeuwde hellingen van de Kazbek erachter, Kazbegi, Georgië",
+      "cs": "Kostel Nejsvětější Trojice v Gergeti na hřebeni nad Stepancmindou, za ním zasněžené svahy hory Kazbek, Kazbegi, Gruzie",
+      "pl": "Kościół Świętej Trójcy w Gergeti na grzbiecie nad Stepancmindą, w tle ośnieżone zbocza góry Kazbek, Kazbegi, Gruzja"
+    },
+    tags: ['caucasus','planning','travel-tips','safety'],
+    keywords: "is the Caucasus safe, is Georgia safe 2027, is Armenia safe, is Azerbaijan safe, Caucasus travel safety, Georgia Armenia Azerbaijan travel advisory, is it safe to travel to Georgia, Caucasus travel advice 2027, travel to Caucasus safe",
+  },
 ]
 
 // Blog title translation for a given article key from ui.json

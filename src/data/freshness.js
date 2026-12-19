@@ -136,6 +136,7 @@ export const pages = [
   page('blog:georgia-armenia-in-10-days', '/blog/georgia-armenia-in-10-days', 'georgia', 'blog', C, ['driving times', 'Sadakhlo border procedure', 'season window', 'tour inclusions'], [], { lastVerified: '2026-12-11' }),
   page('blog:georgia-in-7-days', '/blog/georgia-in-7-days', 'georgia', 'blog', C, ['driving times', 'season window', 'tour inclusions', 'Military Highway winter closures'], [], { lastVerified: '2026-12-11' }),
   page('blog:azerbaijan-in-7-days', '/blog/azerbaijan-in-7-days', 'azerbaijan', 'blog', C, ['driving times', 'season window', 'tour inclusions', 'Gobustan mud-volcano access (Niva vs complex)'], [], { lastVerified: '2026-12-11' }),
+  page('blog:is-the-caucasus-safe-to-visit-2027', '/blog/is-the-caucasus-safe-to-visit-2027', 'caucasus', 'blog', C, ['FCDO advisory areas', 'Armenia–Azerbaijan border status', 'protests in Tbilisi', 'Georgia insurance requirement'], [], { lastVerified: '2026-12-19', lastChanged: '2026-12-19' }),
   page('blog:essential-georgian-words-phrases', '/blog/essential-georgian-words-phrases', 'georgia', 'blog', C, ['none time-sensitive'], [], { lastVerified: '2026-12-11', lastChanged: '2026-12-11' }),
   page('blog:essential-azerbaijani-words-phrases', '/blog/essential-azerbaijani-words-phrases', 'azerbaijan', 'blog', C, ['English proficiency statement'], [], { lastVerified: '2026-12-11', lastChanged: '2026-12-11' }),
   page('blog:essential-armenian-words', '/blog/essential-armenian-words', 'armenia', 'blog', C, ['English proficiency statement'], [], { lastVerified: '2026-12-11' }),
