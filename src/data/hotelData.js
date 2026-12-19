@@ -1435,6 +1435,9 @@ export const hotelAliases = {
   // owner supplied them; the canonical records carry the longer names.
   'Akhaltsikhe Inn': 'Akhaltsikhe Inn (Junior Suite Room)',
   'Gino Wellness Rabati': 'Hotel Gino Wellness Rabati',
+  // The 13-Day Private Georgia & Armenia Tour names the Borjomi mid-range
+  // hotel "Borjomi Bridge Hotel"; the canonical record is 'Bridge Hotel'.
+  'Borjomi Bridge Hotel': 'Bridge Hotel',
 }
 
 // Resolve a name as written in the tour data to its canonical hotelData key,

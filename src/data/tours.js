@@ -27519,23 +27519,23 @@ export const tours = [
     "days": 13,
     "places": [
       "tbilisi",
-      "telavi",
-      "batonistsikhe-castle",
-      "tsinandali-estate",
-      "sighnaghi",
-      "bodbe-monastery",
       "jvari-monastery",
       "mtskheta",
-      "ananuri-fortress",
       "gudauri-panorama",
       "gudauri",
       "kazbegi",
       "gergeti-trinity-church",
+      "ananuri-fortress",
+      "telavi",
+      "batonistsikhe-castle",
+      "tsinandali-estate",
+      "bodbe-monastery",
+      "sighnaghi",
       "uplistsikhe",
       "borjomi",
+      "vardzia",
       "akhaltsikhe",
       "rabati-fortress",
-      "vardzia",
       "sadakhlo-border",
       "haghpat",
       "lake-sevan",
@@ -27548,46 +27548,46 @@ export const tours = [
       "symphony-of-stones",
       "geghard"
     ],
-    "description": "The 13-Day Private Georgia & Armenia Tour is a 13-day, 12-night journey from Tbilisi to Yerevan, for one to four travelers. It covers the wine country of Kakheti, Tbilisi, the Georgian Military Highway to Mount Kazbek, Borjomi, Rabati and the cave city of Vardzia, then Haghpat, Lake Sevan and Yerevan under Mount Ararat, with four UNESCO World Heritage Sites on the way.\n\nYou fly into Tbilisi, cross into Armenia on foot at Sadakhlo and fly home from Yerevan. A separate vehicle and English-speaking guide serve you in each country, and your Armenian guide waits on the far side of the border.\n\nYou stay five nights in Tbilisi — the arrival night, two after Kakheti, one after Kazbegi and one after Vardzia — two in Telavi, one in Kazbegi, one in Akhaltsikhe and three in Yerevan. The days are full but the walks are short, and the longest drives, on Days 7, 9 and 10, are 5 to 6.5 hours. May, June, September and October are the best months; July and August are hot in Tbilisi and Yerevan.\n\nGood to know: expect cobbled streets, stairs and uneven ground — Sevanavank is about 200 steps — so comfortable shoes with good grip are best. Churches, monasteries and mosques are active places of worship; cover shoulders and knees, and bring a light scarf. Some museums and sights close on certain weekdays, so for your start day we may keep the same places but change the order of the stops.",
+    "description": "The 13-Day Private Georgia & Armenia Tour is a 13-day, 12-night journey from Tbilisi to Yerevan, for one to four travelers. It covers the wine country of Kakheti, Tbilisi, the Georgian Military Highway to Mount Kazbek, Borjomi, Rabati and the cave city of Vardzia, then Haghpat, Lake Sevan and Yerevan under Mount Ararat, with four UNESCO World Heritage Sites on the way.\n\nYou fly into Tbilisi, cross into Armenia on foot at Sadakhlo and fly home from Yerevan. A separate vehicle and English-speaking guide serve you in each country, and your Armenian guide waits on the far side of the border.\n\nYou stay four nights in Tbilisi — the arrival night, one after the city tour, one after Kakheti and one after Borjomi — one in Kazbegi, two in Telavi, two in Borjomi and three in Yerevan. The days are full but the walks are short, and the longest drives, on Days 4, 8 and 10, are 4 to 5 hours. May, June, September and October are the best months; July and August are hot in Tbilisi and Yerevan.\n\nGood to know: expect cobbled streets, stairs and uneven ground — Sevanavank is about 200 steps — so comfortable shoes with good grip are best. Churches, monasteries and mosques are active places of worship; cover shoulders and knees, and bring a light scarf. Some museums and sights close on certain weekdays, so for your start day we may keep the same places but change the order of the stops.",
     "listingDescription": "A private 13-day route from Tbilisi to Yerevan through Georgia and Armenia — Kakheti wine country, Tbilisi and Kazbegi, Borjomi, Rabati and Vardzia, then Lake Sevan, Yerevan and the sights around Mount Ararat, with one border crossing on foot.",
     "seoTitle": "13-Day Private Georgia & Armenia Tour",
     "metaDescription": "Private 13-day Georgia and Armenia tour from Tbilisi to Yerevan for 1–4 travelers: Kakheti, Kazbegi, Borjomi, Vardzia, Haghpat, Lake Sevan and Yerevan.",
     "itinerary": [
       {
         "title": "Day 1: Arrival in Tbilisi",
-        "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 2:00 p.m. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 3:00 p.m. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
-        "title": "Day 2: Tbilisi – Winery Lunch – Telavi",
-        "content": "<p>This morning you leave Tbilisi and drive east over the Gombori Pass into Kakheti, Georgia's wine region. You stop at a winery near Kvareli for lunch and a tasting of local wines, before continuing to Telavi, where you stay for two nights.</p><ul><li>Drive from Tbilisi into Kakheti;</li><li>Lunch and wine tasting at a winery near Kvareli;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 6-7 hours</li><li><strong>Driving duration:</strong> 3 hours</li></ul>"
+        "title": "Day 2: Tbilisi City Tour – Holy Trinity Cathedral – Metekhi Church – Narikala Fortress – Abanotubani – Peace Bridge",
+        "content": "<p>The tour starts at Holy Trinity Cathedral — Sameba — one of the largest Orthodox churches in the world, rising above the city. From there you’ll visit the clifftop Metekhi church, perched above the river, then ride the cable car up to the Narikala fortress for the view over the whole of Tbilisi. Walking down from the fortress, you’ll pass through Abanotubani, the district of brick-domed sulfur bathhouses the city was built on and named after, then wander the Old Town lanes to the leaning clock tower of the Rezo Gabriadze theatre. Free evening in Tbilisi.</p><ul><li>Visit Holy Trinity Cathedral (Sameba);</li><li>See Metekhi Church;</li><li>Ride the cable car to Narikala Fortress;</li><li>Walk through the Abanotubani sulfur bath district;</li><li>See the Rezo Gabriadze Theatre clock tower;</li><li>Walk across the Peace Bridge;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
-        "title": "Day 3: Telavi – Batonistsikhe – Tsinandali – Winery Lunch and Tasting – Telavi",
-        "content": "<p>The day starts with a walk through Telavi: the old town, the giant 900-year-old plane tree and Batonistsikhe, the walled palace of the kings of Kakheti, with the rooms of King Erekle II and a small museum.</p><p>Then out to Tsinandali Estate, the 19th-century home and park of Prince Alexander Chavchavadze, where Georgia's first European-style wines were bottled and the cellar still holds bottles from the 1800s.</p><p>After the house and gardens you stop at a family winery for lunch and a tasting, with the chance to see a qvevri, the buried clay vessel used for traditional Georgian winemaking, and the afternoon ends back in Telavi.</p><ul><li>Walk through Telavi and see the 900-year-old plane tree;</li><li>Visit Batonistsikhe Castle;</li><li>Visit Tsinandali Estate;</li><li>Lunch and wine tasting at a family winery;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 7-8 hours</li><li><strong>Driving duration:</strong> 1.5 hours</li></ul>"
+        "title": "Day 3: Tbilisi – Jvari – Mtskheta – Gudauri – Kazbegi",
+        "content": "<p>North today, up the old Georgian Military Highway into the Caucasus. The first stop is Mtskheta, the old capital and religious center of Georgia — the great Svetitskhoveli Cathedral in the town, and Jvari Monastery on the hill above it, both UNESCO sites. Further up the road you pass the turquoise Jinvali reservoir and stop where the Black and White Aragvi rivers meet, their two colors running side by side before they blend into one, and again at the Gudauri Panorama for the wide view back down the valley. The village of Pasanauri makes a good stop for lunch. From there the road climbs over the Jvari Pass to Kazbegi, a small town under the snows of Mount Kazbek, where you arrive in the afternoon.</p><ul><li>Visit Jvari Monastery and Svetitskhoveli Cathedral in Mtskheta (UNESCO World Heritage Site);</li><li>See the meeting of the Black and White Aragvi rivers and the Gudauri Panorama;</li><li>Overnight stay in Kazbegi.</li><li><strong>Duration of the tour:</strong> 7-8 hours</li><li><strong>Driving duration:</strong> 3.5 hours</li></ul>"
       },
       {
-        "title": "Day 4: Telavi – Sighnaghi – Bodbe – Tbilisi",
-        "content": "<p>You leave Telavi and drive along the Alazani Valley to Sighnaghi, the small walled town known as the City of Love, with its cobbled streets, wooden balconies and long views over the valley to the Caucasus.</p><p>Nearby is Bodbe, a convent on a hillside and the burial place of St. Nino, who brought Christianity to Georgia in the 4th century.</p><p>From there it is a straightforward drive to Tbilisi, where you arrive in the early afternoon, with the rest of the day free in the capital.</p><ul><li>Visit Sighnaghi;</li><li>Visit Bodbe Monastery;</li><li>Drive to Tbilisi and check in;</li><li>Free afternoon in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 5-6 hours</li><li><strong>Driving duration:</strong> 3 hours</li></ul>"
+        "title": "Day 4: Kazbegi – Gergeti Trinity Church – Ananuri – Telavi",
+        "content": "<p>In the morning, when the mountain is usually at its clearest, the car takes you up to Gergeti Trinity, the 14th-century church that stands alone on a ridge at 2,170 meters below Mount Kazbek; a short path leads from the parking area to the church. Then you drive back down the Georgian Military Highway to Ananuri, a 17th-century fortress with two churches standing over the Jinvali reservoir. Instead of returning to Tbilisi, you continue east over the hills into Kakheti, Georgia’s wine country, and reach Telavi in the late afternoon. In the evening you have dinner in Telavi.</p><ul><li>Visit Gergeti Trinity Church below Mount Kazbek;</li><li>Stop at Ananuri Fortress above the Jinvali reservoir;</li><li>Drive over the hills into Kakheti, with dinner in Telavi;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 4.5 hours</li></ul>"
       },
       {
-        "title": "Day 5: Tbilisi City Tour",
-        "content": "<p>The tour starts at Holy Trinity Cathedral, Sameba, one of the largest Orthodox churches in the world, rising above the city. From there you visit the clifftop Metekhi Church above the river, then ride the cable car up to Narikala Fortress for the view over Tbilisi.</p><p>Walking down from the fortress, you pass through Abanotubani, the district of brick-domed sulfur bathhouses the city was built on and named after, then wander the Old Town lanes to the leaning clock tower of the Rezo Gabriadze Theatre and cross the glass Peace Bridge. The rest of the day is free.</p><ul><li>Visit Holy Trinity Cathedral (Sameba);</li><li>See Metekhi Church;</li><li>Ride the cable car to Narikala Fortress;</li><li>Walk through the Abanotubani sulfur bath district;</li><li>See the Rezo Gabriadze Theatre clock tower and cross the Peace Bridge;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "title": "Day 5: Telavi – Batonistsikhe – Tsinandali – Lunch and Wine Tasting – Telavi",
+        "content": "<p>A day in Kakheti’s wine country. In Telavi you visit Batonistsikhe, the 18th-century palace and fortress of King Erekle II, and see the giant plane tree in the town center, said to be some 900 years old. Then you drive to Tsinandali, the estate of the poet Prince Alexander Chavchavadze, who made some of Georgia’s first European-style wines here, and visit the house museum, the old wine cellar and the English-style park. Lunch is at a winery, where you taste wines made in qvevri, the large clay jars buried in the ground in which Georgians have made wine for 8,000 years, together with chacha, the Georgian grape brandy. The afternoon is free in Telavi.</p><ul><li>Visit Batonistsikhe, the royal palace of Telavi;</li><li>Visit the house museum and park of Tsinandali;</li><li>Lunch and wine tasting at a winery;</li><li>Overnight stay in Telavi.</li><li><strong>Duration of the tour:</strong> 6-7 hours</li><li><strong>Driving duration:</strong> 1 hour</li></ul>"
       },
       {
-        "title": "Day 6: Tbilisi – Jvari – Mtskheta – Ananuri – Gudauri – Stepantsminda (Kazbegi)",
-        "content": "<p>North today, up the Georgian Military Highway into the Caucasus. The first stop is Mtskheta, Georgia's old capital and spiritual heart: Jvari Monastery on the hill above the meeting of two rivers, and Svetitskhoveli Cathedral in the town below, both on the UNESCO list.</p><p>Then a pause at Ananuri, a fortress and its churches standing over Jinvali Reservoir, with a lunch stop on the way.</p><p>Further up you stop where the Black and White Aragvi rivers meet, their two colors running side by side before they blend, and again at Gudauri Panorama.</p><p>The road crosses the Jvari Pass at 2,379 meters and drops to Stepantsminda, usually called Kazbegi, below Mount Kazbek.</p><ul><li>Visit Jvari Monastery (UNESCO World Heritage Site);</li><li>Visit Mtskheta and Svetitskhoveli Cathedral (UNESCO World Heritage Site);</li><li>Stop at Ananuri Fortress above Jinvali Reservoir, with a lunch stop on the way;</li><li>See the meeting of the Black and White Aragvi rivers;</li><li>Stop at Gudauri Panorama and cross the Jvari Pass;</li><li>Overnight stay in Kazbegi.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 3.5 hours</li></ul>"
+        "title": "Day 6: Telavi – Bodbe Monastery – Sighnaghi – Tbilisi",
+        "content": "<p>Today you cross the Alazani Valley to Bodbe, a convent among cypress trees and the burial place of St. Nino, who brought Christianity to Georgia. Just above it is Sighnaghi, a small hill town of cobbled lanes and wooden balconies inside an 18th-century wall with more than twenty towers, looking out over the valley to the Caucasus, with time for lunch and a walk at your own pace. In the afternoon you drive back to Tbilisi for a free evening.</p><ul><li>Visit Bodbe Monastery;</li><li>Walk through Sighnaghi, with time for lunch;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 7-8 hours</li><li><strong>Driving duration:</strong> 3.5 hours</li></ul>"
       },
       {
-        "title": "Day 7: Kazbegi – Gergeti Trinity Church – Uplistsikhe – Tbilisi",
-        "content": "<p>The morning starts with a short drive up to Gergeti Trinity Church, the 14th-century church at 2,170 meters with Mount Kazbek behind it.</p><p>You then leave the mountains the way you came, with a lunch stop in the valley, and turn west of Mtskheta to Uplistsikhe, a town carved into the rock above the Mtkvari River that dates back to the Iron Age.</p><p>From there it is approximately an hour and a half back to Tbilisi for the night.</p><ul><li>Visit Gergeti Trinity Church;</li><li>Drive back down the Georgian Military Highway, with a lunch stop;</li><li>Visit Uplistsikhe cave town;</li><li>Return to Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 9-10 hours</li><li><strong>Driving duration:</strong> 5.5 hours</li></ul>"
+        "title": "Day 7: Tbilisi – Uplistsikhe – Borjomi – Borjomi-Kharagauli National Park",
+        "content": "<p>Today you head west. Uplistsikhe is a town carved into a rocky hillside above the Mtkvari river that goes back to the Iron Age, with halls, streets and a theater cut from the rock. From there the road follows the river into the forested Borjomi gorge to Borjomi, the spa town famous for its mineral water. In the afternoon you take a walk on an easy trail in Borjomi-Kharagauli National Park, one of the largest protected forests in the Caucasus, and taste the mineral water at the spring in the town’s old Central Park.</p><ul><li>Explore the rock-cut town of Uplistsikhe;</li><li>Walk in Borjomi-Kharagauli National Park and taste the mineral water of Borjomi;</li><li>Overnight stay in Borjomi.</li><li><strong>Duration of the tour:</strong> 7-8 hours</li><li><strong>Driving duration:</strong> 3 hours</li></ul>"
       },
       {
-        "title": "Day 8: Tbilisi – Borjomi – Akhaltsikhe – Rabati Castle",
-        "content": "<p>Today you leave the capital and head southwest into the Lesser Caucasus. The first stop is Borjomi, the spa town known for its mineral water, with a short walk through the riverside park, where you can taste the water at the spring.</p><p>After lunch you continue to Akhaltsikhe, where Rabati Castle, a restored fortress complex with a mosque, a church and a museum inside its walls, overlooks the old town. You spend the night in Akhaltsikhe, close to Vardzia, which you visit tomorrow.</p><ul><li>Drive southwest from Tbilisi to Borjomi;</li><li>Walk through Borjomi Park;</li><li>Visit Rabati Castle in Akhaltsikhe;</li><li>Overnight stay in Akhaltsikhe.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 3.5-4 hours</li></ul>"
+        "title": "Day 8: Borjomi – Khertvisi Fortress – Vardzia – Akhaltsikhe – Rabati Castle – Borjomi",
+        "content": "<p>A day trip south into the dry canyon of the Mtkvari. On the way you stop at Khertvisi, one of Georgia’s oldest fortresses, on a rock where two rivers meet. Vardzia is a cave monastery cut into a cliff in the 12th century under Queen Tamar, once with hundreds of rooms, chapels and tunnels on several levels, and the Church of the Dormition with its royal frescoes. On the way back you visit Rabati Castle in Akhaltsikhe, a large restored fortress where a mosque and a church stand within the same walls, before returning to Borjomi.</p><ul><li>Short stop at Khertvisi Fortress;</li><li>Explore the cave monastery of Vardzia;</li><li>Visit Rabati Castle in Akhaltsikhe;</li><li>Overnight stay in Borjomi.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 4 hours</li></ul>"
       },
       {
-        "title": "Day 9: Akhaltsikhe – Vardzia – Tbilisi",
-        "content": "<p>An early start for the drive south to Vardzia, a cave monastery carved into a cliff above the Mtkvari River in the 12th and 13th centuries, once home to hundreds of monks across its churches, cells and tunnels.</p><p>You have time to explore it before the long drive back to Tbilisi, with a lunch stop on the way, arriving in the evening for your last night in Georgia.</p><p>Access to parts of Vardzia can change after rockfalls; we check the current access before departure, and your guide adjusts the visit if a section is closed.</p><ul><li>Drive to Vardzia;</li><li>Visit the Vardzia cave monastery complex;</li><li>Drive back to Tbilisi, with a lunch stop;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 10-11 hours</li><li><strong>Driving duration:</strong> 6-6.5 hours</li></ul>"
+        "title": "Day 9: Borjomi – Chronicles of Georgia – Tbilisi",
+        "content": "<p>A free morning in Borjomi, then a drive of about two and a half hours back to Tbilisi. On the edge of the city you stop at the Chronicles of Georgia, a monumental memorial on a hill above the Tbilisi Sea: sixteen huge pillars, each more than 30 meters high, covered with bronze reliefs of scenes from Georgian history and the Bible. The rest of the afternoon and the evening are free in Tbilisi.</p><ul><li>Drive back to Tbilisi with a stop at the Chronicles of Georgia;</li><li>Free afternoon and evening in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 3 hours</li></ul>"
       },
       {
         "title": "Day 10: Tbilisi – Sadakhlo Border – Bagratashen – Haghpat – Lake Sevan – Sevanavank – Yerevan",
@@ -27608,16 +27608,10 @@ export const tours = [
     ],
     "accommodations": [
       {
-        "city": "Tbilisi (5 nights)",
+        "city": "Tbilisi (4 nights)",
         "luxury": "Ambassadori",
         "midRange": "Ibis Styles Tbilisi Center",
         "economy": "Ginger Hotel"
-      },
-      {
-        "city": "Telavi (2 nights)",
-        "luxury": "Tsinandali Estate, A Radisson Collection Hotel",
-        "midRange": "Park Hotel Tsinandali",
-        "economy": "Hotel & Wine Cellar ARGE"
       },
       {
         "city": "Kazbegi (1 night)",
@@ -27626,10 +27620,16 @@ export const tours = [
         "economy": "Hotel Horizon"
       },
       {
-        "city": "Akhaltsikhe (1 night)",
-        "luxury": "Gino Wellness Rabati",
-        "midRange": "Akhaltsikhe Inn",
-        "economy": "Hotel Beni"
+        "city": "Telavi (2 nights)",
+        "luxury": "Tsinandali Estate, A Radisson Collection Hotel",
+        "midRange": "Park Hotel Tsinandali",
+        "economy": "Hotel & Wine Cellar ARGE"
+      },
+      {
+        "city": "Borjomi (2 nights)",
+        "luxury": "Crowne Plaza Borjomi",
+        "midRange": "Borjomi Bridge Hotel",
+        "economy": "Boutique Hotel Borjomi Verde"
       },
       {
         "city": "Yerevan (3 nights)",
@@ -27675,7 +27675,8 @@ export const tours = [
       "All transfers as per itinerary, by private air-conditioned vehicle (car for 1–2 travelers, minivan for 3–4), with a separate vehicle in each country;",
       "English-speaking guide in each country on all sightseeing days (Days 2–12);",
       "Entrance fees as per itinerary;",
-      "Lunch and wine tasting at Kakheti wineries on Days 2 and 3;",
+      "Dinner in Telavi on Day 4;",
+      "Lunch and wine tasting at a winery in Kakheti on Day 5;",
       "Dinner in Yerevan on Day 11;",
       "Still water."
     ],
