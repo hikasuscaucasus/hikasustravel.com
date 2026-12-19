@@ -27558,7 +27558,7 @@ export const tours = [
         "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 3:00 p.m. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
-        "title": "Day 2: Tbilisi City Tour – Holy Trinity Cathedral – Metekhi Church – Narikala Fortress – Abanotubani – Peace Bridge",
+        "title": "Day 2: Tbilisi City Tour",
         "content": "<p>The tour starts at Holy Trinity Cathedral — Sameba — one of the largest Orthodox churches in the world, rising above the city. From there you’ll visit the clifftop Metekhi church, perched above the river, then ride the cable car up to the Narikala fortress for the view over the whole of Tbilisi. Walking down from the fortress, you’ll pass through Abanotubani, the district of brick-domed sulfur bathhouses the city was built on and named after, then wander the Old Town lanes to the leaning clock tower of the Rezo Gabriadze theatre. Free evening in Tbilisi.</p><ul><li>Visit Holy Trinity Cathedral (Sameba);</li><li>See Metekhi Church;</li><li>Ride the cable car to Narikala Fortress;</li><li>Walk through the Abanotubani sulfur bath district;</li><li>See the Rezo Gabriadze Theatre clock tower;</li><li>Walk across the Peace Bridge;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
