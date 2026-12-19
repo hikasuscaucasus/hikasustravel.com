@@ -4,91 +4,91 @@
     "7-day-gudauri-ski-tour-from-tbilisi": {
       "approved": "2026-10-16",
       "pricing": [
-        { "travelers": "Single Supplement", "luxury": "1355", "midRange": "680", "economy": "395" },
-        { "travelers": "1", "luxury": "3220", "midRange": "1875", "economy": "1235" },
-        { "travelers": "2", "luxury": "1690", "midRange": "1020", "economy": "660" },
-        { "travelers": "3", "luxury": "2130", "midRange": "1225", "economy": "770" },
-        { "travelers": "4", "luxury": "1630", "midRange": "960", "economy": "595" }
+        { "travelers": "Single Supplement", "luxury": "1395", "midRange": "695", "economy": "395" },
+        { "travelers": "1", "luxury": "3350", "midRange": "1950", "economy": "1285" },
+        { "travelers": "2", "luxury": "1760", "midRange": "1065", "economy": "690" },
+        { "travelers": "3", "luxury": "2215", "midRange": "1275", "economy": "795" },
+        { "travelers": "4", "luxury": "1695", "midRange": "995", "economy": "620" }
       ]
     },
     "8-day-winter-ski-tour-from-kutaisi": {
       "approved": "2026-10-16",
       "pricing": [
-        { "travelers": "Single Supplement", "luxury": "1380", "midRange": "695", "economy": "425" },
-        { "travelers": "1", "luxury": "3530", "midRange": "2180", "economy": "1550" },
-        { "travelers": "2", "luxury": "1850", "midRange": "1180", "economy": "830" },
-        { "travelers": "3", "luxury": "2245", "midRange": "1350", "economy": "895" },
-        { "travelers": "4", "luxury": "1725", "midRange": "1055", "economy": "695" }
+        { "travelers": "Single Supplement", "luxury": "1435", "midRange": "725", "economy": "445" },
+        { "travelers": "1", "luxury": "3675", "midRange": "2270", "economy": "1615" },
+        { "travelers": "2", "luxury": "1925", "midRange": "1230", "economy": "865" },
+        { "travelers": "3", "luxury": "2335", "midRange": "1395", "economy": "935" },
+        { "travelers": "4", "luxury": "1795", "midRange": "1095", "economy": "725" }
       ]
     },
     "11-day-winter-ski-tour-from-kutaisi": {
       "approved": "2026-10-16",
       "pricing": [
-        { "travelers": "Single Supplement", "luxury": "2580", "midRange": "1145", "economy": "715" },
-        { "travelers": "1", "luxury": "5990", "midRange": "3390", "economy": "2395" },
-        { "travelers": "2", "luxury": "2995", "midRange": "1850", "economy": "1295" },
-        { "travelers": "3", "luxury": "3804", "midRange": "2162", "economy": "1475" },
-        { "travelers": "4", "luxury": "2860", "midRange": "1695", "economy": "1155" }
+        { "travelers": "Single Supplement", "luxury": "2685", "midRange": "1195", "economy": "745" },
+        { "travelers": "1", "luxury": "6230", "midRange": "3530", "economy": "2495" },
+        { "travelers": "2", "luxury": "3115", "midRange": "1925", "economy": "1350" },
+        { "travelers": "3", "luxury": "3960", "midRange": "2250", "economy": "1535" },
+        { "travelers": "4", "luxury": "2975", "midRange": "1765", "economy": "1195" }
       ]
     },
     "7-day-azerbaijan-tour": {
       "approved": "2026-10-28",
       "pricing": [
-        { "travelers": "Single Supplement", "luxury": "535", "midRange": "395", "economy": "225" },
-        { "travelers": "1", "luxury": "2470", "midRange": "2195", "economy": "1795" },
-        { "travelers": "2", "luxury": "1395", "midRange": "1270", "economy": "1080" },
-        { "travelers": "3", "luxury": "1280", "midRange": "1150", "economy": "965" },
-        { "travelers": "4", "luxury": "1190", "midRange": "1045", "economy": "860" }
+        { "travelers": "Single Supplement", "luxury": "560", "midRange": "395", "economy": "235" },
+        { "travelers": "1", "luxury": "2570", "midRange": "2285", "economy": "1870" },
+        { "travelers": "2", "luxury": "1455", "midRange": "1325", "economy": "1125" },
+        { "travelers": "3", "luxury": "1335", "midRange": "1195", "economy": "995" },
+        { "travelers": "4", "luxury": "1240", "midRange": "1090", "economy": "895" }
       ]
     },
     "13-day-georgia-armenia-tour": {
       "approved": "2026-10-31",
       "pricing": [
-        { "travelers": "Single Supplement", "luxury": "1110", "midRange": "650", "economy": "380" },
-        { "travelers": "1", "luxury": "6495", "midRange": "5485", "economy": "4895" },
-        { "travelers": "2", "luxury": "3550", "midRange": "2960", "economy": "2665" },
-        { "travelers": "3", "luxury": "3420", "midRange": "2670", "economy": "2290" },
-        { "travelers": "4", "luxury": "2730", "midRange": "2135", "economy": "1835" }
+        { "travelers": "Single Supplement", "luxury": "1155", "midRange": "680", "economy": "395" },
+        { "travelers": "1", "luxury": "6755", "midRange": "5695", "economy": "5095" },
+        { "travelers": "2", "luxury": "3695", "midRange": "3080", "economy": "2775" },
+        { "travelers": "3", "luxury": "3560", "midRange": "2780", "economy": "2385" },
+        { "travelers": "4", "luxury": "2840", "midRange": "2220", "economy": "1895" }
       ]
     },
     "13-day-azerbaijan-georgia-tour": {
       "approved": "2026-10-31",
       "pricing": [
-        { "travelers": "Single Supplement", "luxury": "1130", "midRange": "665", "economy": "365" },
-        { "travelers": "1", "luxury": "6295", "midRange": "5290", "economy": "4695" },
-        { "travelers": "2", "luxury": "3555", "midRange": "2995", "economy": "2690" },
-        { "travelers": "3", "luxury": "3425", "midRange": "2720", "economy": "2315" },
-        { "travelers": "4", "luxury": "2730", "midRange": "2180", "economy": "1875" }
+        { "travelers": "Single Supplement", "luxury": "1175", "midRange": "695", "economy": "380" },
+        { "travelers": "1", "luxury": "6550", "midRange": "5495", "economy": "4885" },
+        { "travelers": "2", "luxury": "3695", "midRange": "3115", "economy": "2795" },
+        { "travelers": "3", "luxury": "3565", "midRange": "2830", "economy": "2395" },
+        { "travelers": "4", "luxury": "2840", "midRange": "2270", "economy": "1950" }
       ]
     },
     "16-day-caucasus-tour": {
       "approved": "2026-10-31",
       "pricing": [
-        { "travelers": "Single Supplement", "luxury": "1340", "midRange": "850", "economy": "485" },
-        { "travelers": "1", "luxury": "7895", "midRange": "6865", "economy": "6085" },
-        { "travelers": "2", "luxury": "4430", "midRange": "3840", "economy": "3450" },
-        { "travelers": "3", "luxury": "4225", "midRange": "3465", "economy": "2955" },
-        { "travelers": "4", "luxury": "3390", "midRange": "2790", "economy": "2395" }
+        { "travelers": "Single Supplement", "luxury": "1395", "midRange": "885", "economy": "495" },
+        { "travelers": "1", "luxury": "8195", "midRange": "7140", "economy": "6330" },
+        { "travelers": "2", "luxury": "4595", "midRange": "3995", "economy": "3590" },
+        { "travelers": "3", "luxury": "4395", "midRange": "3595", "economy": "3075" },
+        { "travelers": "4", "luxury": "3530", "midRange": "2895", "economy": "2495" }
       ]
     },
     "8-day-azerbaijan-tour": {
       "approved": "2026-10-28",
       "pricing": [
-        { "travelers": "Single Supplement", "luxury": "595", "midRange": "480", "economy": "245" },
-        { "travelers": "1", "luxury": "2895", "midRange": "2655", "economy": "2190" },
-        { "travelers": "2", "luxury": "1650", "midRange": "1540", "economy": "1295" },
-        { "travelers": "3", "luxury": "1535", "midRange": "1390", "economy": "1155" },
-        { "travelers": "4", "luxury": "1395", "midRange": "1255", "economy": "1025" }
+        { "travelers": "Single Supplement", "luxury": "620", "midRange": "495", "economy": "255" },
+        { "travelers": "1", "luxury": "2995", "midRange": "2765", "economy": "2280" },
+        { "travelers": "2", "luxury": "1720", "midRange": "1595", "economy": "1350" },
+        { "travelers": "3", "luxury": "1595", "midRange": "1450", "economy": "1195" },
+        { "travelers": "4", "luxury": "1455", "midRange": "1295", "economy": "1070" }
       ]
     },
     "7-day-georgia-tour": {
       "approved": "2026-11-22",
       "pricing": [
-        { "travelers": "1", "luxury": "3640", "midRange": "2855", "economy": "2530" },
-        { "travelers": "2", "luxury": "1945", "midRange": "1495", "economy": "1350" },
-        { "travelers": "3", "luxury": "1895", "midRange": "1350", "economy": "1135" },
-        { "travelers": "4", "luxury": "1485", "midRange": "1050", "economy": "890" },
-        { "travelers": "Single Supplement", "luxury": "695", "midRange": "345", "economy": "185" }
+        { "travelers": "1", "luxury": "3790", "midRange": "2970", "economy": "2635" },
+        { "travelers": "2", "luxury": "2025", "midRange": "1555", "economy": "1395" },
+        { "travelers": "3", "luxury": "1975", "midRange": "1395", "economy": "1180" },
+        { "travelers": "4", "luxury": "1545", "midRange": "1095", "economy": "930" },
+        { "travelers": "Single Supplement", "luxury": "725", "midRange": "360", "economy": "195" }
       ]
     }
   }

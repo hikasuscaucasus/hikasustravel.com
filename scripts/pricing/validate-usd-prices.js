@@ -15,7 +15,7 @@ import { readFileSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import * as cheerio from 'cheerio'
-import { eurToUsd, checkInvariants, parseAmount } from './eur-to-usd.js'
+import { eurToUsd, checkInvariants, parseAmount, uplift4 } from './eur-to-usd.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(__dirname, '../..')
@@ -40,14 +40,17 @@ const stats = { ledgerEntries: 0, sourceChecks: 0, pagesChecked: 0, offersChecke
 // ---------------------------------------------------------------------------
 // 1. Re-derive every ledger entry from its ORIGINAL EUR and compare with the current source
 const bySlug = new Map(tours.map((t) => [t.slug, t]))
+// December 2026: private tours carry a further +4% (then the owner rule) on top of the migrated value
+const upIf = (slug, usd) => (bySlug.get(slug)?.type === 'private' ? uplift4(usd) : usd)
 const expectedTable = new Map() // slug -> { cells: Map(field->usd), from, classic4, group, supplement }
 for (const e of ledger.entries) {
   if (isOwnerPriced(e.slug)) continue
   stats.ledgerEntries++
-  const r = eurToUsd(e.eur)
-  const inv = checkInvariants(r)
+  const r0 = eurToUsd(e.eur)
+  const inv = checkInvariants(r0)
   if (inv.length) bad(`${e.slug} ${e.field}`, inv.join('; '))
-  if (r.finalUsd !== e.finalUsd) bad(`${e.slug} ${e.field}`, `ledger final ${e.finalUsd} != recomputed ${r.finalUsd} from EUR ${e.eur}`)
+  if (r0.finalUsd !== e.finalUsd) bad(`${e.slug} ${e.field}`, `ledger final ${e.finalUsd} != recomputed ${r0.finalUsd} from EUR ${e.eur}`)
+  const r = { ...r0, finalUsd: upIf(e.slug, r0.finalUsd) }
   if (r.finalUsd % 5 !== 0) bad(`${e.slug} ${e.field}`, `final ${r.finalUsd} does not end in 0/5`)
   const tour = bySlug.get(e.slug)
   if (!tour) { bad(e.slug, 'tour no longer in tours.js'); continue }
@@ -93,12 +96,12 @@ for (const o of original.tours) {
       const before = o.pricing[i][k], after = t.pricing[i][k]
       if (k === 'travelers') { if (before !== after) bad(o.slug, `row ${i} travelers changed`); continue }
       if (!/^\d+$/.test(after) || Number(after) <= 0) bad(o.slug, `pricing[${i}].${k} = ${JSON.stringify(after)} is not a positive integer`)
-      if (Number(after) !== eurToUsd(parseAmount(before)).finalUsd) bad(o.slug, `pricing[${i}].${k}: ${before} -> ${after}, expected ${eurToUsd(parseAmount(before)).finalUsd}`)
+      if (Number(after) !== upIf(o.slug, eurToUsd(parseAmount(before)).finalUsd)) bad(o.slug, `pricing[${i}].${k}: ${before} -> ${after}, expected ${upIf(o.slug, eurToUsd(parseAmount(before)).finalUsd)}`)
     }
   }
   for (const k of ['pricePerPerson', 'singleSupplement']) {
     if (o[k] === undefined) continue
-    if (Number(t[k]) !== eurToUsd(parseAmount(o[k])).finalUsd) bad(o.slug, `${k}: ${o[k]} -> ${t[k]}`)
+    if (Number(t[k]) !== upIf(o.slug, eurToUsd(parseAmount(o[k])).finalUsd)) bad(o.slug, `${k}: ${o[k]} -> ${t[k]}`)
   }
 }
 // from-price reconciliation (same business logic as the components)
@@ -108,7 +111,7 @@ const expectedFor = (slug) => {
   const o = original.tours.find((x) => x.slug === slug)
   if (t.type === 'group') return { from: Number(t.pricePerPerson), supplement: Number(t.singleSupplement), card: Number(t.pricePerPerson) }
   const from = minOf(t.pricing)
-  if (!isOwnerPriced(slug) && from !== eurToUsd(minOf(o.pricing)).finalUsd) bad(slug, `from-price ${from} != converted original minimum ${eurToUsd(minOf(o.pricing)).finalUsd}`)
+  if (!isOwnerPriced(slug) && from !== upIf(slug, eurToUsd(minOf(o.pricing)).finalUsd)) bad(slug, `from-price ${from} != converted original minimum ${upIf(slug, eurToUsd(minOf(o.pricing)).finalUsd)}`)
   const classic4 = t.pricing.find((r) => r.travelers === '4')
   return { from, card: classic4 ? parseAmount(classic4.economy) : null, cells: t.pricing.flatMap((r) => [r.luxury, r.midRange, r.economy].map(parseAmount)) }
 }

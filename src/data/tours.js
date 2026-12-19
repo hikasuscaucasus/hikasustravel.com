@@ -2923,7 +2923,7 @@ export const tours = [
       "Main region: Kakheti",
       "Two nights in Telavi",
       "Hotels included",
-      "From 665 USD per person",
+      "From 695 USD per person",
       "Customizable route"
     ],
     "faq": [
@@ -2949,7 +2949,7 @@ export const tours = [
       },
       {
         "title": "How much does the tour cost?",
-        "content": "<p>Pricing is per person and depends on your group size and accommodation level, starting from 665 USD per person (Classic package, four travelers). Larger groups pay less per person; a single supplement applies for a single room. Send your dates and group size for an exact quote.</p>"
+        "content": "<p>Pricing is per person and depends on your group size and accommodation level, starting from 695 USD per person (Classic package, four travelers). Larger groups pay less per person; a single supplement applies for a single room. Send your dates and group size for an exact quote.</p>"
       },
       {
         "title": "When is the best time to take this tour?",
@@ -2979,8 +2979,8 @@ export const tours = [
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "lowPrice": "665",
-        "highPrice": "1895",
+        "lowPrice": "695",
+        "highPrice": "1975",
         "offerCount": "3",
         "url": "https://www.hikasustravel.com/en/private-tours/3-day-kakheti-wine-and-food-tour-from-tbilisi/"
       }
@@ -3029,33 +3029,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "265",
-        "midRange": "130",
-        "economy": "90"
+        "luxury": "280",
+        "midRange": "135",
+        "economy": "95"
       },
       {
         "travelers": "1",
-        "luxury": "1895",
-        "midRange": "1555",
-        "economy": "1395"
+        "luxury": "1975",
+        "midRange": "1620",
+        "economy": "1455"
       },
       {
         "travelers": "2",
-        "luxury": "1150",
-        "midRange": "955",
-        "economy": "865"
+        "luxury": "1195",
+        "midRange": "995",
+        "economy": "895"
       },
       {
         "travelers": "3",
-        "luxury": "1015",
-        "midRange": "830",
-        "economy": "745"
+        "luxury": "1060",
+        "midRange": "865",
+        "economy": "775"
       },
       {
         "travelers": "4",
-        "luxury": "925",
-        "midRange": "740",
-        "economy": "665"
+        "luxury": "965",
+        "midRange": "770",
+        "economy": "695"
       }
     ],
     "included": [
@@ -3400,7 +3400,7 @@ export const tours = [
       "Visits Kutaisi & Batumi",
       "Returns to Tbilisi",
       "Hotels included",
-      "From 765 USD per person",
+      "From 795 USD per person",
       "Customizable route"
     ],
     "faq": [
@@ -3465,33 +3465,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "330",
+        "luxury": "345",
         "midRange": "195",
         "economy": "95"
       },
       {
         "travelers": "1",
-        "luxury": "2570",
-        "midRange": "2195",
-        "economy": "1995"
+        "luxury": "2675",
+        "midRange": "2285",
+        "economy": "2075"
       },
       {
         "travelers": "2",
-        "luxury": "1430",
-        "midRange": "1195",
-        "economy": "1095"
+        "luxury": "1490",
+        "midRange": "1245",
+        "economy": "1140"
       },
       {
         "travelers": "3",
-        "luxury": "1195",
-        "midRange": "990",
-        "economy": "890"
+        "luxury": "1245",
+        "midRange": "1030",
+        "economy": "930"
       },
       {
         "travelers": "4",
-        "luxury": "1060",
-        "midRange": "875",
-        "economy": "765"
+        "luxury": "1095",
+        "midRange": "895",
+        "economy": "795"
       }
     ],
     "included": [
@@ -4113,33 +4113,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "2230",
-        "midRange": "1695",
-        "economy": "1565"
+        "luxury": "2320",
+        "midRange": "1765",
+        "economy": "1630"
       },
       {
         "travelers": "2",
-        "luxury": "1195",
-        "midRange": "895",
-        "economy": "840"
+        "luxury": "1245",
+        "midRange": "935",
+        "economy": "875"
       },
       {
         "travelers": "3",
-        "luxury": "1025",
-        "midRange": "740",
-        "economy": "670"
+        "luxury": "1070",
+        "midRange": "770",
+        "economy": "695"
       },
       {
         "travelers": "4",
-        "luxury": "915",
-        "midRange": "630",
-        "economy": "555"
+        "luxury": "955",
+        "midRange": "655",
+        "economy": "580"
       },
       {
         "travelers": "Single Supplement",
         "luxury": "395",
-        "midRange": "180",
-        "economy": "135"
+        "midRange": "190",
+        "economy": "140"
       }
     ],
     "included": [
@@ -4791,33 +4791,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "2625",
-        "midRange": "2085",
-        "economy": "1895"
+        "luxury": "2730",
+        "midRange": "2170",
+        "economy": "1975"
       },
       {
         "travelers": "2",
-        "luxury": "1435",
-        "midRange": "1150",
-        "economy": "1045"
+        "luxury": "1495",
+        "midRange": "1195",
+        "economy": "1090"
       },
       {
         "travelers": "3",
-        "luxury": "1230",
-        "midRange": "955",
-        "economy": "850"
+        "luxury": "1280",
+        "midRange": "995",
+        "economy": "885"
       },
       {
         "travelers": "4",
-        "luxury": "1095",
-        "midRange": "825",
-        "economy": "720"
+        "luxury": "1140",
+        "midRange": "860",
+        "economy": "750"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "435",
-        "midRange": "220",
-        "economy": "135"
+        "luxury": "455",
+        "midRange": "230",
+        "economy": "140"
       }
     ],
     "included": [
@@ -5337,33 +5337,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "3640",
-        "midRange": "2855",
-        "economy": "2530"
+        "luxury": "3790",
+        "midRange": "2970",
+        "economy": "2635"
       },
       {
         "travelers": "2",
-        "luxury": "1945",
-        "midRange": "1495",
-        "economy": "1350"
+        "luxury": "2025",
+        "midRange": "1555",
+        "economy": "1395"
       },
       {
         "travelers": "3",
-        "luxury": "1895",
-        "midRange": "1350",
-        "economy": "1135"
+        "luxury": "1975",
+        "midRange": "1395",
+        "economy": "1180"
       },
       {
         "travelers": "4",
-        "luxury": "1485",
-        "midRange": "1050",
-        "economy": "890"
+        "luxury": "1545",
+        "midRange": "1095",
+        "economy": "930"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "695",
-        "midRange": "345",
-        "economy": "185"
+        "luxury": "725",
+        "midRange": "360",
+        "economy": "195"
       }
     ],
     "included": [
@@ -6316,7 +6316,7 @@ export const tours = [
       "Private tour",
       "Starts & ends in Tbilisi",
       "Hotels included",
-      "From 890 USD per person"
+      "From 930 USD per person"
     ]
   },
   {
@@ -6403,33 +6403,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "3355",
-        "midRange": "2770",
-        "economy": "2645"
+        "luxury": "3490",
+        "midRange": "2885",
+        "economy": "2755"
       },
       {
         "travelers": "2",
-        "luxury": "1895",
-        "midRange": "1550",
-        "economy": "1495"
+        "luxury": "1975",
+        "midRange": "1615",
+        "economy": "1555"
       },
       {
         "travelers": "3",
-        "luxury": "1565",
-        "midRange": "1275",
-        "economy": "1225"
+        "luxury": "1630",
+        "midRange": "1330",
+        "economy": "1275"
       },
       {
         "travelers": "4",
-        "luxury": "1435",
-        "midRange": "1095",
-        "economy": "1050"
+        "luxury": "1495",
+        "midRange": "1140",
+        "economy": "1095"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "495",
-        "midRange": "215",
-        "economy": "180"
+        "luxury": "515",
+        "midRange": "225",
+        "economy": "190"
       }
     ],
     "included": [
@@ -7374,7 +7374,7 @@ export const tours = [
       "Hotels included",
       "4 flexible ski days",
       "Available December 15 – March 15",
-      "From 595 USD per person",
+      "From 620 USD per person",
       "Customizable route"
     ],
     "faq": [
@@ -7400,7 +7400,7 @@ export const tours = [
       },
       {
         "title": "How much does a ski holiday in Gudauri cost?",
-        "content": "<p>Pricing is per person and depends on your group size and accommodation level, starting from 595 USD per person for the Classic package. Gudauri is one of the most affordable quality ski destinations in Europe. Send your dates and group size for an exact quote.</p>"
+        "content": "<p>Pricing is per person and depends on your group size and accommodation level, starting from 620 USD per person for the Classic package. Gudauri is one of the most affordable quality ski destinations in Europe. Send your dates and group size for an exact quote.</p>"
       },
       {
         "title": "Do I need special insurance to ski in Georgia?",
@@ -7541,8 +7541,8 @@ export const tours = [
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "lowPrice": "595",
-        "highPrice": "3220",
+        "lowPrice": "620",
+        "highPrice": "3350",
         "offerCount": "3",
         "url": "https://www.hikasustravel.com/en/private-tours/7-day-gudauri-ski-tour-from-tbilisi/"
       }
@@ -7613,33 +7613,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "1355",
-        "midRange": "680",
+        "luxury": "1395",
+        "midRange": "695",
         "economy": "395"
       },
       {
         "travelers": "1",
-        "luxury": "3220",
-        "midRange": "1875",
-        "economy": "1235"
+        "luxury": "3350",
+        "midRange": "1950",
+        "economy": "1285"
       },
       {
         "travelers": "2",
-        "luxury": "1690",
-        "midRange": "1020",
-        "economy": "660"
+        "luxury": "1760",
+        "midRange": "1065",
+        "economy": "690"
       },
       {
         "travelers": "3",
-        "luxury": "2130",
-        "midRange": "1225",
-        "economy": "770"
+        "luxury": "2215",
+        "midRange": "1275",
+        "economy": "795"
       },
       {
         "travelers": "4",
-        "luxury": "1630",
-        "midRange": "960",
-        "economy": "595"
+        "luxury": "1695",
+        "midRange": "995",
+        "economy": "620"
       }
     ],
     "included": [
@@ -7741,33 +7741,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "3615",
-        "midRange": "2685",
-        "economy": "2460"
+        "luxury": "3760",
+        "midRange": "2795",
+        "economy": "2560"
       },
       {
         "travelers": "2",
-        "luxury": "2040",
-        "midRange": "1525",
-        "economy": "1390"
+        "luxury": "2125",
+        "midRange": "1590",
+        "economy": "1450"
       },
       {
         "travelers": "3",
-        "luxury": "1790",
-        "midRange": "1295",
-        "economy": "1165"
+        "luxury": "1865",
+        "midRange": "1350",
+        "economy": "1215"
       },
       {
         "travelers": "4",
-        "luxury": "1645",
-        "midRange": "1145",
-        "economy": "995"
+        "luxury": "1695",
+        "midRange": "1195",
+        "economy": "1035"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "665",
-        "midRange": "320",
-        "economy": "215"
+        "luxury": "695",
+        "midRange": "335",
+        "economy": "225"
       }
     ],
     "included": [
@@ -8870,7 +8870,7 @@ export const tours = [
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "lowPrice": "1330",
+        "lowPrice": "1385",
         "offerCount": "3",
         "availability": "https://schema.org/InStock",
         "url": "https://www.hikasustravel.com/en/private-tours/8-day-georgia-culture-and-adventure-tour/"
@@ -8993,33 +8993,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "4120",
-        "midRange": "3020",
-        "economy": "2935"
+        "luxury": "4285",
+        "midRange": "3145",
+        "economy": "3055"
       },
       {
         "travelers": "2",
-        "luxury": "2350",
-        "midRange": "1790",
-        "economy": "1725"
+        "luxury": "2445",
+        "midRange": "1865",
+        "economy": "1795"
       },
       {
         "travelers": "3",
-        "luxury": "2125",
-        "midRange": "1565",
-        "economy": "1490"
+        "luxury": "2195",
+        "midRange": "1630",
+        "economy": "1550"
       },
       {
         "travelers": "4",
-        "luxury": "1950",
-        "midRange": "1395",
-        "economy": "1330"
+        "luxury": "2030",
+        "midRange": "1455",
+        "economy": "1385"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "720",
-        "midRange": "385",
-        "economy": "270"
+        "luxury": "750",
+        "midRange": "395",
+        "economy": "285"
       }
     ],
     "included": [
@@ -9738,7 +9738,7 @@ export const tours = [
       "Two nights in Kutaisi",
       "Hotels included",
       "4 full free ski days",
-      "From 695 USD per person",
+      "From 725 USD per person",
       "Customizable route"
     ],
     "faq": [
@@ -10136,8 +10136,8 @@ export const tours = [
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "lowPrice": "695",
-        "highPrice": "3530",
+        "lowPrice": "725",
+        "highPrice": "3675",
         "offerCount": "3",
         "url": "https://www.hikasustravel.com/en/private-tours/8-day-winter-ski-tour-from-kutaisi/"
       }
@@ -10216,33 +10216,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "1380",
-        "midRange": "695",
-        "economy": "425"
+        "luxury": "1435",
+        "midRange": "725",
+        "economy": "445"
       },
       {
         "travelers": "1",
-        "luxury": "3530",
-        "midRange": "2180",
-        "economy": "1550"
+        "luxury": "3675",
+        "midRange": "2270",
+        "economy": "1615"
       },
       {
         "travelers": "2",
-        "luxury": "1850",
-        "midRange": "1180",
-        "economy": "830"
+        "luxury": "1925",
+        "midRange": "1230",
+        "economy": "865"
       },
       {
         "travelers": "3",
-        "luxury": "2245",
-        "midRange": "1350",
-        "economy": "895"
+        "luxury": "2335",
+        "midRange": "1395",
+        "economy": "935"
       },
       {
         "travelers": "4",
-        "luxury": "1725",
-        "midRange": "1055",
-        "economy": "695"
+        "luxury": "1795",
+        "midRange": "1095",
+        "economy": "725"
       }
     ],
     "included": [
@@ -10352,33 +10352,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "4365",
-        "midRange": "3395",
-        "economy": "3230"
+        "luxury": "4540",
+        "midRange": "3535",
+        "economy": "3360"
       },
       {
         "travelers": "2",
-        "luxury": "2395",
-        "midRange": "1895",
-        "economy": "1790"
+        "luxury": "2495",
+        "midRange": "1975",
+        "economy": "1865"
       },
       {
         "travelers": "3",
-        "luxury": "2035",
-        "midRange": "1555",
-        "economy": "1445"
+        "luxury": "2120",
+        "midRange": "1620",
+        "economy": "1495"
       },
       {
         "travelers": "4",
-        "luxury": "1795",
-        "midRange": "1335",
-        "economy": "1230"
+        "luxury": "1870",
+        "midRange": "1390",
+        "economy": "1280"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "670",
-        "midRange": "275",
-        "economy": "220"
+        "luxury": "695",
+        "midRange": "290",
+        "economy": "230"
       }
     ],
     "included": [
@@ -11356,33 +11356,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "3855",
-        "midRange": "3095",
-        "economy": "2765"
+        "luxury": "3995",
+        "midRange": "3220",
+        "economy": "2880"
       },
       {
         "travelers": "2",
-        "luxury": "2095",
-        "midRange": "1695",
-        "economy": "1515"
+        "luxury": "2180",
+        "midRange": "1765",
+        "economy": "1580"
       },
       {
         "travelers": "3",
-        "luxury": "1795",
-        "midRange": "1395",
-        "economy": "1230"
+        "luxury": "1870",
+        "midRange": "1455",
+        "economy": "1280"
       },
       {
         "travelers": "4",
-        "luxury": "1620",
-        "midRange": "1230",
-        "economy": "1050"
+        "luxury": "1685",
+        "midRange": "1280",
+        "economy": "1095"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "665",
-        "midRange": "370",
-        "economy": "220"
+        "luxury": "695",
+        "midRange": "385",
+        "economy": "230"
       }
     ],
     "included": [
@@ -12525,33 +12525,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "4095",
-        "midRange": "2990",
-        "economy": "2795"
+        "luxury": "4260",
+        "midRange": "3095",
+        "economy": "2895"
       },
       {
         "travelers": "2",
-        "luxury": "2280",
-        "midRange": "1675",
-        "economy": "1550"
+        "luxury": "2375",
+        "midRange": "1745",
+        "economy": "1615"
       },
       {
         "travelers": "3",
-        "luxury": "1995",
-        "midRange": "1625",
-        "economy": "1270"
+        "luxury": "2075",
+        "midRange": "1690",
+        "economy": "1325"
       },
       {
         "travelers": "4",
-        "luxury": "1795",
-        "midRange": "1225",
-        "economy": "1095"
+        "luxury": "1870",
+        "midRange": "1275",
+        "economy": "1140"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "775",
-        "midRange": "320",
-        "economy": "220"
+        "luxury": "795",
+        "midRange": "335",
+        "economy": "230"
       }
     ],
     "included": [
@@ -13656,33 +13656,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "4890",
-        "midRange": "3845",
-        "economy": "3540"
+        "luxury": "5090",
+        "midRange": "3995",
+        "economy": "3685"
       },
       {
         "travelers": "2",
-        "luxury": "2640",
-        "midRange": "2070",
-        "economy": "1675"
+        "luxury": "2750",
+        "midRange": "2155",
+        "economy": "1745"
       },
       {
         "travelers": "3",
-        "luxury": "2235",
-        "midRange": "1895",
-        "economy": "1495"
+        "luxury": "2325",
+        "midRange": "1975",
+        "economy": "1555"
       },
       {
         "travelers": "4",
-        "luxury": "1985",
-        "midRange": "1435",
-        "economy": "1260"
+        "luxury": "2065",
+        "midRange": "1495",
+        "economy": "1295"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "780",
-        "midRange": "390",
-        "economy": "270"
+        "luxury": "795",
+        "midRange": "395",
+        "economy": "285"
       }
     ],
     "included": [
@@ -14893,33 +14893,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "5735",
-        "midRange": "4590",
-        "economy": "3995"
+        "luxury": "5965",
+        "midRange": "4775",
+        "economy": "4155"
       },
       {
         "travelers": "2",
-        "luxury": "3095",
-        "midRange": "2495",
-        "economy": "2315"
+        "luxury": "3220",
+        "midRange": "2595",
+        "economy": "2395"
       },
       {
         "travelers": "3",
-        "luxury": "2615",
-        "midRange": "2030",
-        "economy": "1845"
+        "luxury": "2720",
+        "midRange": "2095",
+        "economy": "1920"
       },
       {
         "travelers": "4",
-        "luxury": "2295",
-        "midRange": "1725",
-        "economy": "1550"
+        "luxury": "2390",
+        "midRange": "1795",
+        "economy": "1615"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "875",
-        "midRange": "595",
-        "economy": "290"
+        "luxury": "895",
+        "midRange": "620",
+        "economy": "295"
       }
     ],
     "included": [
@@ -15878,7 +15878,7 @@ export const tours = [
       "Four nights in Bakuriani",
       "Hotels included",
       "7 flexible ski days",
-      "From 1,155 USD per person",
+      "From 1,195 USD per person",
       "Customizable route"
     ],
     "faq": [
@@ -16290,8 +16290,8 @@ export const tours = [
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "lowPrice": "1155",
-        "highPrice": "5990",
+        "lowPrice": "1195",
+        "highPrice": "6230",
         "offerCount": "3",
         "url": "https://www.hikasustravel.com/en/private-tours/11-day-winter-ski-tour-from-kutaisi/"
       }
@@ -16380,33 +16380,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "2580",
-        "midRange": "1145",
-        "economy": "715"
+        "luxury": "2685",
+        "midRange": "1195",
+        "economy": "745"
       },
       {
         "travelers": "1",
-        "luxury": "5990",
-        "midRange": "3390",
-        "economy": "2395"
+        "luxury": "6230",
+        "midRange": "3530",
+        "economy": "2495"
       },
       {
         "travelers": "2",
-        "luxury": "2995",
-        "midRange": "1850",
-        "economy": "1295"
+        "luxury": "3115",
+        "midRange": "1925",
+        "economy": "1350"
       },
       {
         "travelers": "3",
-        "luxury": "3804",
-        "midRange": "2162",
-        "economy": "1475"
+        "luxury": "3960",
+        "midRange": "2250",
+        "economy": "1535"
       },
       {
         "travelers": "4",
-        "luxury": "2860",
-        "midRange": "1695",
-        "economy": "1155"
+        "luxury": "2975",
+        "midRange": "1765",
+        "economy": "1195"
       }
     ],
     "included": [
@@ -16560,33 +16560,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "5990",
-        "midRange": "4795",
-        "economy": "4435"
+        "luxury": "6230",
+        "midRange": "4990",
+        "economy": "4615"
       },
       {
         "travelers": "2",
-        "luxury": "3195",
-        "midRange": "2565",
-        "economy": "2350"
+        "luxury": "3325",
+        "midRange": "2670",
+        "economy": "2445"
       },
       {
         "travelers": "3",
-        "luxury": "2685",
-        "midRange": "2075",
-        "economy": "1855"
+        "luxury": "2795",
+        "midRange": "2160",
+        "economy": "1930"
       },
       {
         "travelers": "4",
-        "luxury": "2370",
-        "midRange": "1760",
-        "economy": "1540"
+        "luxury": "2465",
+        "midRange": "1830",
+        "economy": "1595"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "890",
-        "midRange": "480",
-        "economy": "325"
+        "luxury": "930",
+        "midRange": "495",
+        "economy": "340"
       }
     ],
     "included": [
@@ -17896,33 +17896,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "6580",
-        "midRange": "5295",
-        "economy": "4785"
+        "luxury": "6845",
+        "midRange": "5495",
+        "economy": "4980"
       },
       {
         "travelers": "2",
-        "luxury": "3580",
-        "midRange": "2885",
-        "economy": "2660"
+        "luxury": "3725",
+        "midRange": "2995",
+        "economy": "2770"
       },
       {
         "travelers": "3",
-        "luxury": "3020",
-        "midRange": "2350",
-        "economy": "2125"
+        "luxury": "3145",
+        "midRange": "2445",
+        "economy": "2195"
       },
       {
         "travelers": "4",
-        "luxury": "2680",
-        "midRange": "1995",
-        "economy": "1790"
+        "luxury": "2790",
+        "midRange": "2075",
+        "economy": "1865"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "995",
-        "midRange": "515",
-        "economy": "370"
+        "luxury": "1035",
+        "midRange": "540",
+        "economy": "385"
       }
     ],
     "included": [
@@ -19171,33 +19171,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "7165",
-        "midRange": "5590",
-        "economy": "5095"
+        "luxury": "7455",
+        "midRange": "5815",
+        "economy": "5295"
       },
       {
         "travelers": "2",
-        "luxury": "3895",
-        "midRange": "3245",
-        "economy": "2750"
+        "luxury": "4055",
+        "midRange": "3375",
+        "economy": "2860"
       },
       {
         "travelers": "3",
-        "luxury": "3355",
-        "midRange": "2520",
-        "economy": "2235"
+        "luxury": "3490",
+        "midRange": "2625",
+        "economy": "2325"
       },
       {
         "travelers": "4",
-        "luxury": "3015",
-        "midRange": "2175",
-        "economy": "1895"
+        "luxury": "3140",
+        "midRange": "2265",
+        "economy": "1975"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "1230",
-        "midRange": "640",
-        "economy": "445"
+        "luxury": "1280",
+        "midRange": "670",
+        "economy": "465"
       }
     ],
     "included": [
@@ -20944,33 +20944,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "10495",
-        "midRange": "8350",
-        "economy": "7680"
+        "luxury": "10915",
+        "midRange": "8685",
+        "economy": "7990"
       },
       {
         "travelers": "2",
-        "luxury": "5695",
-        "midRange": "4530",
-        "economy": "4140"
+        "luxury": "5925",
+        "midRange": "4695",
+        "economy": "4295"
       },
       {
         "travelers": "3",
-        "luxury": "4865",
-        "midRange": "3720",
-        "economy": "4455"
+        "luxury": "5060",
+        "midRange": "3870",
+        "economy": "4635"
       },
       {
         "travelers": "4",
-        "luxury": "4295",
-        "midRange": "3190",
-        "economy": "2795"
+        "luxury": "4470",
+        "midRange": "3320",
+        "economy": "2895"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "1740",
-        "midRange": "890",
-        "economy": "595"
+        "luxury": "1795",
+        "midRange": "930",
+        "economy": "620"
       }
     ],
     "included": [
@@ -22392,11 +22392,11 @@ export const tours = [
       { "city": "Yerevan (3 nights)", "luxury": "DoubleTree by Hilton", "midRange": "Yerevan Place", "economy": "Ani Central Inn" }
     ],
     "pricing": [
-      { "travelers": "Single Supplement", "luxury": "890", "midRange": "530", "economy": "325" },
-      { "travelers": "1", "luxury": "5445", "midRange": "4475", "economy": "3995" },
-      { "travelers": "2", "luxury": "2895", "midRange": "2395", "economy": "2170" },
-      { "travelers": "3", "luxury": "2730", "midRange": "2080", "economy": "1790" },
-      { "travelers": "4", "luxury": "2220", "midRange": "1715", "economy": "1450" }
+      { "travelers": "Single Supplement", "luxury": "930", "midRange": "555", "economy": "340" },
+      { "travelers": "1", "luxury": "5665", "midRange": "4655", "economy": "4155" },
+      { "travelers": "2", "luxury": "2995", "midRange": "2495", "economy": "2260" },
+      { "travelers": "3", "luxury": "2840", "midRange": "2165", "economy": "1865" },
+      { "travelers": "4", "luxury": "2295", "midRange": "1785", "economy": "1495" }
     ],
     "included": [
       "Accommodation in standard double/twin room, with breakfast included;",
@@ -23306,33 +23306,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "215",
-        "midRange": "215",
-        "economy": "215"
+        "luxury": "225",
+        "midRange": "225",
+        "economy": "225"
       },
       {
         "travelers": "1",
-        "luxury": "4030",
-        "midRange": "4030",
-        "economy": "4030"
+        "luxury": "4195",
+        "midRange": "4195",
+        "economy": "4195"
       },
       {
         "travelers": "2",
-        "luxury": "2290",
-        "midRange": "2290",
-        "economy": "2290"
+        "luxury": "2385",
+        "midRange": "2385",
+        "economy": "2385"
       },
       {
         "travelers": "3",
-        "luxury": "1885",
-        "midRange": "1885",
-        "economy": "1885"
+        "luxury": "1960",
+        "midRange": "1960",
+        "economy": "1960"
       },
       {
         "travelers": "4",
-        "luxury": "1535",
-        "midRange": "1535",
-        "economy": "1535"
+        "luxury": "1595",
+        "midRange": "1595",
+        "economy": "1595"
       }
     ],
     "included": [
@@ -24011,11 +24011,11 @@ export const tours = [
       { "city": "Yerevan (3 nights)", "luxury": "DoubleTree by Hilton Yerevan City Centre", "midRange": "Yerevan Place", "economy": "Ani Central Inn" }
     ],
     "pricing": [
-      { "travelers": "Single Supplement", "luxury": "1225", "midRange": "780", "economy": "445" },
-      { "travelers": "1", "luxury": "7275", "midRange": "6335", "economy": "5585" },
-      { "travelers": "2", "luxury": "4140", "midRange": "3525", "economy": "3245" },
-      { "travelers": "3", "luxury": "3795", "midRange": "3130", "economy": "2730" },
-      { "travelers": "4", "luxury": "3195", "midRange": "2685", "economy": "2285" }
+      { "travelers": "Single Supplement", "luxury": "1275", "midRange": "795", "economy": "465" },
+      { "travelers": "1", "luxury": "7570", "midRange": "6590", "economy": "5795" },
+      { "travelers": "2", "luxury": "4295", "midRange": "3670", "economy": "3375" },
+      { "travelers": "3", "luxury": "3950", "midRange": "3255", "economy": "2840" },
+      { "travelers": "4", "luxury": "3325", "midRange": "2795", "economy": "2380" }
     ],
     "included": [
       "Accommodation in standard double/twin room, with breakfast included;",
@@ -25199,33 +25199,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "1340",
-        "midRange": "850",
-        "economy": "485"
+        "luxury": "1395",
+        "midRange": "885",
+        "economy": "495"
       },
       {
         "travelers": "1",
-        "luxury": "7895",
-        "midRange": "6865",
-        "economy": "6085"
+        "luxury": "8195",
+        "midRange": "7140",
+        "economy": "6330"
       },
       {
         "travelers": "2",
-        "luxury": "4430",
-        "midRange": "3840",
-        "economy": "3450"
+        "luxury": "4595",
+        "midRange": "3995",
+        "economy": "3590"
       },
       {
         "travelers": "3",
-        "luxury": "4225",
-        "midRange": "3465",
-        "economy": "2955"
+        "luxury": "4395",
+        "midRange": "3595",
+        "economy": "3075"
       },
       {
         "travelers": "4",
-        "luxury": "3390",
-        "midRange": "2790",
-        "economy": "2395"
+        "luxury": "3530",
+        "midRange": "2895",
+        "economy": "2495"
       }
     ],
     "included": [
@@ -26583,33 +26583,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "1130",
-        "midRange": "665",
-        "economy": "365"
+        "luxury": "1175",
+        "midRange": "695",
+        "economy": "380"
       },
       {
         "travelers": "1",
-        "luxury": "6295",
-        "midRange": "5290",
-        "economy": "4695"
+        "luxury": "6550",
+        "midRange": "5495",
+        "economy": "4885"
       },
       {
         "travelers": "2",
-        "luxury": "3555",
-        "midRange": "2995",
-        "economy": "2690"
+        "luxury": "3695",
+        "midRange": "3115",
+        "economy": "2795"
       },
       {
         "travelers": "3",
-        "luxury": "3425",
-        "midRange": "2720",
-        "economy": "2315"
+        "luxury": "3565",
+        "midRange": "2830",
+        "economy": "2395"
       },
       {
         "travelers": "4",
-        "luxury": "2730",
-        "midRange": "2180",
-        "economy": "1875"
+        "luxury": "2840",
+        "midRange": "2270",
+        "economy": "1950"
       }
     ],
     "included": [
@@ -27641,33 +27641,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "Single Supplement",
-        "luxury": "1110",
-        "midRange": "650",
-        "economy": "380"
+        "luxury": "1155",
+        "midRange": "680",
+        "economy": "395"
       },
       {
         "travelers": "1",
-        "luxury": "6495",
-        "midRange": "5485",
-        "economy": "4895"
+        "luxury": "6755",
+        "midRange": "5695",
+        "economy": "5095"
       },
       {
         "travelers": "2",
-        "luxury": "3550",
-        "midRange": "2960",
-        "economy": "2665"
+        "luxury": "3695",
+        "midRange": "3080",
+        "economy": "2775"
       },
       {
         "travelers": "3",
-        "luxury": "3420",
-        "midRange": "2670",
-        "economy": "2290"
+        "luxury": "3560",
+        "midRange": "2780",
+        "economy": "2385"
       },
       {
         "travelers": "4",
-        "luxury": "2730",
-        "midRange": "2135",
-        "economy": "1835"
+        "luxury": "2840",
+        "midRange": "2220",
+        "economy": "1895"
       }
     ],
     "included": [
@@ -28731,11 +28731,11 @@ export const tours = [
       { "city": "Yerevan (4 nights)", "luxury": "DoubleTree by Hilton Yerevan City Centre", "midRange": "Yerevan Place", "economy": "Ani Central Inn" }
     ],
     "pricing": [
-      { "travelers": "1", "luxury": "1885", "midRange": "1675", "economy": "1450" },
-      { "travelers": "2", "luxury": "1085", "midRange": "950", "economy": "890" },
-      { "travelers": "3", "luxury": "930", "midRange": "815", "economy": "670" },
-      { "travelers": "4", "luxury": "875", "midRange": "740", "economy": "620" },
-      { "travelers": "Single Supplement", "luxury": "315", "midRange": "270", "economy": "185" }
+      { "travelers": "1", "luxury": "1960", "midRange": "1745", "economy": "1495" },
+      { "travelers": "2", "luxury": "1130", "midRange": "990", "economy": "930" },
+      { "travelers": "3", "luxury": "970", "midRange": "850", "economy": "695" },
+      { "travelers": "4", "luxury": "895", "midRange": "770", "economy": "645" },
+      { "travelers": "Single Supplement", "luxury": "330", "midRange": "285", "economy": "195" }
     ],
     "included": [
       "Accommodation in a standard double/twin room, with breakfast included;",
@@ -29027,7 +29027,7 @@ export const tours = [
       },
       {
         "title": "How much does the tour cost?",
-        "content": "<p>Pricing is per person and depends on your group size and accommodation level, starting from 620 USD per person (Classic package, four travelers). Larger groups pay less per person; a single supplement applies for a single room. Send your dates and group size for an exact quote.</p>"
+        "content": "<p>Pricing is per person and depends on your group size and accommodation level, starting from 645 USD per person (Classic package, four travelers). Larger groups pay less per person; a single supplement applies for a single room. Send your dates and group size for an exact quote.</p>"
       }
     ],
     "tourFormTitle": "5-Day Armenia Highlights Tour: Yerevan, Sevan & the South"
@@ -29113,11 +29113,11 @@ export const tours = [
       { "city": "Dilijan (1 night)", "luxury": "Best Western Plus Paradise Hotel Dilijan", "midRange": "Dili Town Resort and Spa", "economy": "Casanova Inn" }
     ],
     "pricing": [
-      { "travelers": "1", "luxury": "2990", "midRange": "2750", "economy": "2495" },
-      { "travelers": "2", "luxury": "1655", "midRange": "1485", "economy": "1340" },
-      { "travelers": "3", "luxury": "1430", "midRange": "1270", "economy": "1115" },
-      { "travelers": "4", "luxury": "1275", "midRange": "1095", "economy": "965" },
-      { "travelers": "Single Supplement", "luxury": "445", "midRange": "375", "economy": "275" }
+      { "travelers": "1", "luxury": "3095", "midRange": "2860", "economy": "2595" },
+      { "travelers": "2", "luxury": "1725", "midRange": "1545", "economy": "1395" },
+      { "travelers": "3", "luxury": "1490", "midRange": "1325", "economy": "1160" },
+      { "travelers": "4", "luxury": "1330", "midRange": "1140", "economy": "995" },
+      { "travelers": "Single Supplement", "luxury": "465", "midRange": "390", "economy": "290" }
     ],
     "included": [
       "Accommodation in a standard double/twin room, with breakfast included;",
@@ -29529,11 +29529,11 @@ export const tours = [
       { "city": "Dilijan (1 night)", "luxury": "Best Western Plus Paradise Hotel Dilijan", "midRange": "Dili Town Resort and Spa", "economy": "Casanova Inn" }
     ],
     "pricing": [
-      { "travelers": "1", "luxury": "3190", "midRange": "2895", "economy": "2570" },
-      { "travelers": "2", "luxury": "1840", "midRange": "1650", "economy": "1450" },
-      { "travelers": "3", "luxury": "1565", "midRange": "1380", "economy": "1195" },
-      { "travelers": "4", "luxury": "1395", "midRange": "1195", "economy": "1040" },
-      { "travelers": "Single Supplement", "luxury": "530", "midRange": "445", "economy": "315" }
+      { "travelers": "1", "luxury": "3320", "midRange": "2995", "economy": "2675" },
+      { "travelers": "2", "luxury": "1915", "midRange": "1720", "economy": "1495" },
+      { "travelers": "3", "luxury": "1630", "midRange": "1435", "economy": "1245" },
+      { "travelers": "4", "luxury": "1455", "midRange": "1245", "economy": "1085" },
+      { "travelers": "Single Supplement", "luxury": "555", "midRange": "465", "economy": "330" }
     ],
     "included": [
       "Accommodation in a standard double/twin room, with breakfast included;",
@@ -29966,33 +29966,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "3590",
-        "midRange": "3280",
-        "economy": "2895"
+        "luxury": "3735",
+        "midRange": "3395",
+        "economy": "2995"
       },
       {
         "travelers": "2",
-        "luxury": "2095",
-        "midRange": "1890",
-        "economy": "1690"
+        "luxury": "2180",
+        "midRange": "1970",
+        "economy": "1760"
       },
       {
         "travelers": "3",
-        "luxury": "1780",
-        "midRange": "1570",
-        "economy": "1380"
+        "luxury": "1855",
+        "midRange": "1635",
+        "economy": "1435"
       },
       {
         "travelers": "4",
-        "luxury": "1595",
-        "midRange": "1385",
-        "economy": "1230"
+        "luxury": "1660",
+        "midRange": "1440",
+        "economy": "1280"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "595",
-        "midRange": "495",
-        "economy": "355"
+        "luxury": "620",
+        "midRange": "515",
+        "economy": "370"
       }
     ],
     "included": [
@@ -30478,33 +30478,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "2470",
-        "midRange": "2195",
-        "economy": "1795"
+        "luxury": "2570",
+        "midRange": "2285",
+        "economy": "1870"
       },
       {
         "travelers": "2",
-        "luxury": "1395",
-        "midRange": "1270",
-        "economy": "1080"
+        "luxury": "1455",
+        "midRange": "1325",
+        "economy": "1125"
       },
       {
         "travelers": "3",
-        "luxury": "1280",
-        "midRange": "1150",
-        "economy": "965"
+        "luxury": "1335",
+        "midRange": "1195",
+        "economy": "995"
       },
       {
         "travelers": "4",
-        "luxury": "1190",
-        "midRange": "1045",
-        "economy": "860"
+        "luxury": "1240",
+        "midRange": "1090",
+        "economy": "895"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "535",
+        "luxury": "560",
         "midRange": "395",
-        "economy": "225"
+        "economy": "235"
       }
     ],
     "included": [
@@ -30845,33 +30845,33 @@ export const tours = [
     "pricing": [
       {
         "travelers": "1",
-        "luxury": "2895",
-        "midRange": "2655",
-        "economy": "2190"
+        "luxury": "2995",
+        "midRange": "2765",
+        "economy": "2280"
       },
       {
         "travelers": "2",
-        "luxury": "1650",
-        "midRange": "1540",
-        "economy": "1295"
+        "luxury": "1720",
+        "midRange": "1595",
+        "economy": "1350"
       },
       {
         "travelers": "3",
-        "luxury": "1535",
-        "midRange": "1390",
-        "economy": "1155"
+        "luxury": "1595",
+        "midRange": "1450",
+        "economy": "1195"
       },
       {
         "travelers": "4",
-        "luxury": "1395",
-        "midRange": "1255",
-        "economy": "1025"
+        "luxury": "1455",
+        "midRange": "1295",
+        "economy": "1070"
       },
       {
         "travelers": "Single Supplement",
-        "luxury": "595",
-        "midRange": "480",
-        "economy": "245"
+        "luxury": "620",
+        "midRange": "495",
+        "economy": "255"
       }
     ],
     "included": [

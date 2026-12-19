@@ -78,3 +78,13 @@ export function checkInvariants({ wholeUsd, finalUsd }) {
   }
   return problems
 }
+
+/**
+ * December 2026 repricing: +4% on every PRIVATE tour price, then the same
+ * owner rule (x95 band / round up to the next 5). Integer maths:
+ * whole = half-up(old x 1.04). See uplift-private-4pct.mjs.
+ */
+export function uplift4(oldUsd) {
+  const whole = Math.floor((oldUsd * 104 + 50) / 100)
+  return ownerRound(whole).finalUsd
+}
