@@ -90,6 +90,16 @@
         { "travelers": "4", "luxury": "1545", "midRange": "1095", "economy": "930" },
         { "travelers": "Single Supplement", "luxury": "725", "midRange": "360", "economy": "195" }
       ]
+    },
+    "9-day-georgia-food-wine-tour": {
+      "approved": "2026-12-20",
+      "pricing": [
+        { "travelers": "1", "luxury": "5380", "midRange": "4615", "economy": "4280" },
+        { "travelers": "2", "luxury": "3170", "midRange": "2765", "economy": "2590" },
+        { "travelers": "3", "luxury": "2755", "midRange": "2345", "economy": "2175" },
+        { "travelers": "4", "luxury": "2495", "midRange": "2085", "economy": "1915" },
+        { "travelers": "Single Supplement", "luxury": "755", "midRange": "395", "economy": "240" }
+      ]
     }
   }
 }
