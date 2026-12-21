@@ -7,7 +7,7 @@ import useT from '../../i18n/useT'
  * deposit, balance, cancellation bands and payment methods. The figures are
  * the Terms & Conditions' (pages.json `terms`), written once in ui.json and
  * shared by every private and group tour; nothing here lives in tour data.
- * Only steps 2 and 4 differ between the two kinds of tour.
+ * Steps 2, 3 and 4 differ between the two kinds of tour (group tours take a fixed USD 500 deposit, private tours 20%).
  */
 export default function TourBookingInfo({ isGroup = false }) {
   const t = useT()
@@ -20,7 +20,7 @@ export default function TourBookingInfo({ isGroup = false }) {
           <ol className="td-bookinfo__steps">
             <li>{t('booking.step1')}</li>
             <li>{t(`booking.step2${kind}`)}</li>
-            <li>{t('booking.step3')}</li>
+            <li>{t(`booking.step3${isGroup ? 'Group' : ''}`)}</li>
             <li>{t(`booking.step4${kind}`)}</li>
           </ol>
           <p>{t('booking.cancellation')}</p>
