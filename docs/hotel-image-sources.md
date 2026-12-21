@@ -922,3 +922,14 @@ Source: `Images for tours/Hotels/Holiday Inn Telavi` (owner-approved). Converted
 | Holiday Inn Telavi | Outdoor pool | `holiday-inn-telavi-outdoor-pool.webp` | 1024x768 |
 | Holiday Inn Telavi | Fitness room | `holiday-inn-telavi-gym.webp` | 576x768 |
 | Holiday Inn Telavi | Sauna | `holiday-inn-telavi-sauna.webp` | 1024x683 |
+
+## Makmani Boutique Hotel gallery added 2026-12-21 (owner-supplied photos)
+
+Source: `Images for tours/Hotels/Makmani Boutique Hotel` (owner-supplied). Converted to WebP q82 at source width (no upscaling, no colour grading, no scene edits). Replaces Ibis Styles Tbilisi Center on the three Caucasus group tours only; Ibis Styles stays on every other tour. Description/amenities/location facts are original Hikasus wording based on public listings (12 Lermontov Street, Old Tbilisi, near Freedom Square; courtyard; buffet breakfast; free Wi-Fi; air conditioning; 24-hour reception). Star rating deliberately omitted: listings disagree (3.5 vs 4).
+
+| Hotel | Category | Local file | Size |
+|---|---|---|---|
+| Makmani Boutique Hotel | Exterior | `makmani-boutique-hotel-exterior.webp` | 1024x683 |
+| Makmani Boutique Hotel | Room | `makmani-boutique-hotel-room.webp` | 1024x679 |
+| Makmani Boutique Hotel | Bathroom | `makmani-boutique-hotel-bathroom.webp` | 1024x683 |
+| Makmani Boutique Hotel | Breakfast | `makmani-boutique-hotel-breakfast.webp` | 1024x683 |

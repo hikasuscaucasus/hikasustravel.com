@@ -168,6 +168,27 @@ const hotelData = {
       'Easy access to Liberty Square & Old Town',
     ],
   },
+  'Makmani Boutique Hotel': {
+    // Owner-supplied photos (Images for tours/Hotels/Makmani Boutique Hotel), shown in this order.
+    images: [
+      { src: '/images/hotels/makmani-boutique-hotel-exterior.webp', alt: 'Courtyard with turquoise carved wooden balconies at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Exterior' },
+      { src: '/images/hotels/makmani-boutique-hotel-room.webp', alt: 'Guest room with a double bed and a desk at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Room' },
+      { src: '/images/hotels/makmani-boutique-hotel-bathroom.webp', alt: 'Guest bathroom with a glass shower and blue tiles at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Bathroom' },
+      { src: '/images/hotels/makmani-boutique-hotel-breakfast.webp', alt: 'Breakfast spread with fresh bread, pastries and fruit at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Breakfast' },
+    ],
+    description: 'A boutique hotel on Lermontov Street in Old Tbilisi, a short walk from Freedom Square. The rooms look onto a courtyard framed by turquoise carved wooden balconies in the traditional Tbilisi style, which guests use for breakfast and an evening drink.',
+    amenities: [
+      { icon: 'wifi', label: 'Free Wi-Fi' },
+      { icon: 'breakfast', label: 'Buffet Breakfast' },
+      { icon: 'ac', label: 'Air Conditioning' },
+      { icon: 'concierge', label: '24/7 Reception' },
+      { icon: 'terrace', label: 'Courtyard Terrace' },
+    ],
+    locationHighlights: [
+      'On Lermontov Street in Old Tbilisi',
+      'About a 5-minute walk from Freedom Square',
+    ],
+  },
   'Ginger Hotel': {
     // Owner-supplied photos (2026-09-13, see docs/hotel-image-sources.md)
     // replaced the earlier unsourced set, including a real lobby shot in

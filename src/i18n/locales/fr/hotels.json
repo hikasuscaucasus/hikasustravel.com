@@ -151,6 +151,17 @@
       "Salle de bains au design contemporain de l'Ibis Styles Tbilisi Center"
     ]
   },
+  "Makmani Boutique Hotel": {
+    "description": "Un hôtel de charme rue Lermontov, dans la vieille ville de Tbilissi, à quelques pas de la place de la Liberté. Les chambres donnent sur une cour bordée de balcons en bois sculpté turquoise, dans le style traditionnel de Tbilissi, que les clients utilisent pour le petit-déjeuner et un verre en soirée.",
+    "amenities": ["Wi-Fi gratuit", "Petit-déjeuner buffet", "Climatisation", "Réception 24h/24", "Terrasse dans la cour"],
+    "locationHighlights": ["Rue Lermontov, dans la vieille ville de Tbilissi", "À environ 5 minutes à pied de la place de la Liberté"],
+    "imageAlts": [
+      "Cour aux balcons en bois sculpté turquoise du Makmani Boutique Hotel à Tbilissi, Géorgie",
+      "Chambre avec lit double et bureau du Makmani Boutique Hotel à Tbilissi, Géorgie",
+      "Salle de bain avec douche vitrée et carrelage bleu du Makmani Boutique Hotel à Tbilissi, Géorgie",
+      "Buffet du petit-déjeuner avec pain frais, viennoiseries et fruits du Makmani Boutique Hotel à Tbilissi, Géorgie"
+    ]
+  },
   "Ginger Hotel": {
     "description": "Un hôtel économique et chaleureux niché dans les ruelles de la vieille ville de Tbilissi. Le Ginger Hotel propose des chambres propres et confortables dans une ambiance conviviale, une bonne base pour les voyageurs qui veulent loger au cœur de l'animation.",
     "amenities": ["Wi-Fi gratuit", "Petit-déjeuner quotidien", "Climatisation", "Réception 24h/24", "Service de blanchisserie"],

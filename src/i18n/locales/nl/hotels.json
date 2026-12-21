@@ -151,6 +151,17 @@
       "Badkamer met eigentijds design in Ibis Styles Tbilisi Center"
     ]
   },
+  "Makmani Boutique Hotel": {
+    "description": "Een boetiekhotel aan de Lermontovstraat in de oude stad van Tbilisi, op loopafstand van het Vrijheidsplein. De kamers kijken uit op een binnenplaats met turquoise houtgesneden balkons in de traditionele Tbilisische stijl, die gasten gebruiken voor het ontbijt en een drankje 's avonds.",
+    "amenities": ["Gratis wifi", "Ontbijtbuffet", "Airconditioning", "24/7 receptie", "Terras op de binnenplaats"],
+    "locationHighlights": ["Aan de Lermontovstraat in de oude stad van Tbilisi", "Ongeveer 5 minuten lopen van het Vrijheidsplein"],
+    "imageAlts": [
+      "Binnenplaats met turquoise houtgesneden balkons van Makmani Boutique Hotel in Tbilisi, Georgië",
+      "Gastenkamer met tweepersoonsbed en bureau in Makmani Boutique Hotel in Tbilisi, Georgië",
+      "Badkamer met glazen douche en blauwe tegels in Makmani Boutique Hotel in Tbilisi, Georgië",
+      "Ontbijtbuffet met vers brood, gebak en fruit in Makmani Boutique Hotel in Tbilisi, Georgië"
+    ]
+  },
   "Ginger Hotel": {
     "description": "Een vriendelijk, voordelig hotel verscholen in de kronkelende straatjes van de oude stad van Tbilisi. Ginger Hotel biedt schone, comfortabele kamers in een warme sfeer en is een goede uitvalsbasis voor reizigers die midden in de drukte willen zitten.",
     "amenities": ["Gratis wifi", "Dagelijks ontbijt", "Airconditioning", "24/7-receptie", "Wasservice"],

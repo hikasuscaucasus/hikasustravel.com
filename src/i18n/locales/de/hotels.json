@@ -151,6 +151,17 @@
       "Badezimmer mit zeitgenössischem Design im Ibis Styles Tbilisi Center"
     ]
   },
+  "Makmani Boutique Hotel": {
+    "description": "Ein Boutique-Hotel in der Lermontow-Straße in der Altstadt von Tiflis, nur wenige Schritte vom Freiheitsplatz entfernt. Die Zimmer gehen auf einen Innenhof mit türkisfarbenen, geschnitzten Holzbalkonen im traditionellen Tifliser Stil, den die Gäste für das Frühstück und einen Drink am Abend nutzen.",
+    "amenities": ["Kostenloses WLAN", "Frühstücksbuffet", "Klimaanlage", "24/7-Rezeption", "Terrasse im Innenhof"],
+    "locationHighlights": ["In der Lermontow-Straße in der Altstadt von Tiflis", "Etwa 5 Gehminuten vom Freiheitsplatz"],
+    "imageAlts": [
+      "Innenhof mit türkisfarbenen, geschnitzten Holzbalkonen im Makmani Boutique Hotel in Tiflis, Georgien",
+      "Gästezimmer mit Doppelbett und Schreibtisch im Makmani Boutique Hotel in Tiflis, Georgien",
+      "Gästebadezimmer mit Glasdusche und blauen Fliesen im Makmani Boutique Hotel in Tiflis, Georgien",
+      "Frühstücksbuffet mit frischem Brot, Gebäck und Obst im Makmani Boutique Hotel in Tiflis, Georgien"
+    ]
+  },
   "Ginger Hotel": {
     "description": "Ein freundliches, preisgünstiges Hotel in den verwinkelten Gassen der Altstadt von Tiflis. Das Ginger Hotel bietet saubere, komfortable Zimmer in warmer Atmosphäre und ist eine gute Basis für Reisende, die mitten im Geschehen wohnen möchten.",
     "amenities": ["Kostenloses WLAN", "Tägliches Frühstück", "Klimaanlage", "24/7-Rezeption", "Wäscheservice"],

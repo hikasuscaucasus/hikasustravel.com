@@ -178,7 +178,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (4 nights)",
-        "hotel": "Ibis Styles Tbilisi Center"
+        "hotel": "Makmani Boutique Hotel"
       },
       {
         "city": "Kazbegi (1 night)",
@@ -1295,7 +1295,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (3 nights)",
-        "hotel": "Ibis Styles Tbilisi Center"
+        "hotel": "Makmani Boutique Hotel"
       },
       {
         "city": "Kazbegi (1 night)",
@@ -2133,7 +2133,7 @@ export const tours = [
       },
       {
         "city": "Tbilisi (4 nights)",
-        "hotel": "Ibis Styles Tbilisi Center"
+        "hotel": "Makmani Boutique Hotel"
       },
       {
         "city": "Kazbegi (1 night)",

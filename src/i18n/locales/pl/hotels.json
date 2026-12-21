@@ -151,6 +151,17 @@
       "Łazienka o nowoczesnym designie w hotelu Ibis Styles Tbilisi Center"
     ]
   },
+  "Makmani Boutique Hotel": {
+    "description": "Butikowy hotel przy ulicy Lermontowa w Starym Tbilisi, kilka minut spacerem od Placu Wolności. Pokoje wychodzą na dziedziniec otoczony turkusowymi, rzeźbionymi drewnianymi balkonami w tradycyjnym tbiliskim stylu, z którego goście korzystają przy śniadaniu i wieczornym drinku.",
+    "amenities": ["Bezpłatne Wi-Fi", "Śniadanie w formie bufetu", "Klimatyzacja", "Recepcja 24/7", "Taras na dziedzińcu"],
+    "locationHighlights": ["Przy ulicy Lermontowa w Starym Tbilisi", "Około 5 minut spacerem od Placu Wolności"],
+    "imageAlts": [
+      "Dziedziniec z turkusowymi, rzeźbionymi drewnianymi balkonami w hotelu Makmani Boutique Hotel w Tbilisi, Gruzja",
+      "Pokój gościnny z łóżkiem małżeńskim i biurkiem w hotelu Makmani Boutique Hotel w Tbilisi, Gruzja",
+      "Łazienka z szklanym prysznicem i niebieskimi kafelkami w hotelu Makmani Boutique Hotel w Tbilisi, Gruzja",
+      "Śniadanie ze świeżym pieczywem, wypiekami i owocami w hotelu Makmani Boutique Hotel w Tbilisi, Gruzja"
+    ]
+  },
   "Ginger Hotel": {
     "description": "Przyjazny, niedrogi hotel ukryty w krętych uliczkach Starego Miasta w Tbilisi. Ginger Hotel oferuje czyste i wygodne pokoje w ciepłej atmosferze i jest dobrą bazą dla podróżnych, którzy chcą mieszkać w samym centrum wydarzeń.",
     "amenities": ["Bezpłatne Wi-Fi", "Codzienne śniadanie", "Klimatyzacja", "Recepcja 24/7", "Usługa prania"],

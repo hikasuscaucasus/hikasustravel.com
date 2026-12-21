@@ -151,6 +151,17 @@
       "Koupelna se současným designem v hotelu Ibis Styles Tbilisi Center"
     ]
   },
+  "Makmani Boutique Hotel": {
+    "description": "Butikový hotel v ulici Lermontova ve Starém Tbilisi, jen pár minut chůze od náměstí Svobody. Pokoje se otevírají do nádvoří s tyrkysovými vyřezávanými dřevěnými balkony v tradičním tbiliském stylu, které hosté využívají k snídani i k večernímu drinku.",
+    "amenities": ["Wi-Fi zdarma", "Snídaňový bufet", "Klimatizace", "Recepce nepřetržitě", "Terasa na nádvoří"],
+    "locationHighlights": ["V ulici Lermontova ve Starém Tbilisi", "Asi 5 minut pěšky od náměstí Svobody"],
+    "imageAlts": [
+      "Nádvoří s tyrkysovými vyřezávanými dřevěnými balkony v hotelu Makmani Boutique Hotel v Tbilisi, Gruzie",
+      "Pokoj s dvoulůžkem a psacím stolem v hotelu Makmani Boutique Hotel v Tbilisi, Gruzie",
+      "Koupelna se skleněným sprchovým koutem a modrými dlaždicemi v hotelu Makmani Boutique Hotel v Tbilisi, Gruzie",
+      "Snídaňový bufet s čerstvým chlebem, pečivem a ovocem v hotelu Makmani Boutique Hotel v Tbilisi, Gruzie"
+    ]
+  },
   "Ginger Hotel": {
     "description": "Příjemný cenově dostupný hotel ukrytý v klikatých uličkách tbiliského Starého Města. Ginger Hotel nabízí čisté a pohodlné pokoje ve vřelé atmosféře a je dobrou základnou pro cestovatele, kteří chtějí bydlet přímo v centru dění.",
     "amenities": ["Wi-Fi zdarma", "Každodenní snídaně", "Klimatizace", "Recepce 24/7", "Prádelní služba"],
