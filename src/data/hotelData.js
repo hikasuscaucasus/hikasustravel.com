@@ -171,7 +171,7 @@ const hotelData = {
   'Makmani Boutique Hotel': {
     // Owner-supplied photos (Images for tours/Hotels/Makmani Boutique Hotel), shown in this order.
     images: [
-      { src: '/images/hotels/makmani-boutique-hotel-exterior.webp', alt: 'Courtyard with turquoise carved wooden balconies at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Exterior' },
+      { src: '/images/hotels/makmani-boutique-hotel-courtyard.webp', alt: 'Courtyard with turquoise carved wooden balconies at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Exterior' },
       { src: '/images/hotels/makmani-boutique-hotel-room.webp', alt: 'Guest room with a double bed and a desk at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Room' },
       { src: '/images/hotels/makmani-boutique-hotel-bathroom.webp', alt: 'Guest bathroom with a glass shower and blue tiles at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Bathroom' },
       { src: '/images/hotels/makmani-boutique-hotel-breakfast.webp', alt: 'Breakfast spread with fresh bread, pastries and fruit at Makmani Boutique Hotel in Tbilisi, Georgia', category: 'Breakfast' },

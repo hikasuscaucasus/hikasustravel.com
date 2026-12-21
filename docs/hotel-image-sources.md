@@ -929,7 +929,7 @@ Source: `Images for tours/Hotels/Makmani Boutique Hotel` (owner-supplied). Conve
 
 | Hotel | Category | Local file | Size |
 |---|---|---|---|
-| Makmani Boutique Hotel | Exterior | `makmani-boutique-hotel-exterior.webp` | 1024x683 |
+| Makmani Boutique Hotel | Exterior | `makmani-boutique-hotel-courtyard.webp` | 1024x683 |
 | Makmani Boutique Hotel | Room | `makmani-boutique-hotel-room.webp` | 1024x679 |
 | Makmani Boutique Hotel | Bathroom | `makmani-boutique-hotel-bathroom.webp` | 1024x683 |
 | Makmani Boutique Hotel | Breakfast | `makmani-boutique-hotel-breakfast.webp` | 1024x683 |
