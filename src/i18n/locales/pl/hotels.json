@@ -389,6 +389,19 @@
       "Łazienka z nowoczesnym wyposażeniem w hotelu Northgate Hotel w Stepancmindzie"
     ]
   },
+  "Hotel Memoir Kazbegi": {
+    "description": "Nowoczesny hotel z cegły i szkła przy ulicy 9 Kwietnia w Stepancmindzie, pod ośnieżonymi szczytami Wielkiego Kaukazu. Oferuje współczesne pokoje, salon ze stołem bilardowym, restaurację z kawiarnią, śniadanie w formie bufetu oraz taras na dachu z widokiem na miasteczko i góry.",
+    "amenities": ["Śniadanie w formie bufetu", "Restauracja i kawiarnia", "Taras na dachu", "Bezpłatny parking"],
+    "locationHighlights": ["Przy ulicy 9 Kwietnia w Stepancmindzie", "Widok na góry z tarasu na dachu"],
+    "imageAlts": [
+      "Ceglana fasada z szyldem hotelu na tle ośnieżonych gór w hotelu Hotel Memoir Kazbegi w Stepancmindzie, Gruzja",
+      "Salon ze skórzanymi fotelami i stołem bilardowym w hotelu Hotel Memoir Kazbegi w Stepancmindzie, Gruzja",
+      "Pokój z dwoma łóżkami, biurkiem i telewizorem w hotelu Hotel Memoir Kazbegi w Stepancmindzie, Gruzja",
+      "Łazienka z szklaną kabiną prysznicową i umywalką na postumencie w hotelu Hotel Memoir Kazbegi w Stepancmindzie, Gruzja",
+      "Bufet śniadaniowy z ciepłymi daniami, serami i wędlinami w hotelu Hotel Memoir Kazbegi w Stepancmindzie, Gruzja",
+      "Taras na dachu z wiklinowymi fotelami i widokiem na góry w hotelu Hotel Memoir Kazbegi w Stepancmindzie, Gruzja"
+    ]
+  },
   "Hotel Horizon": {
     "description": "Niedrogi hotel w stylu pensjonatu w Stepancmindzie, z prostymi, czystymi pokojami i szczerą gruzińską serdecznością. Hotel Horizon sprawdzi się u podróżnych, którzy chcą zwiedzić region Kazbegi bez dużych wydatków, z domowymi posiłkami i przyjazną atmosferą.",
     "amenities": ["Bezpłatne Wi-Fi", "Posiłki domowe", "Ogrzewanie centralne", "Bezpłatny parking", "Taras ogrodowy"],

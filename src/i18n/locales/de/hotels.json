@@ -389,6 +389,19 @@
       "Badezimmer mit moderner Ausstattung im Northgate Hotel in Stepanzminda"
     ]
   },
+  "Hotel Memoir Kazbegi": {
+    "description": "Ein modernes Hotel aus Backstein und Glas in der Straße des 9. April in Stepanzminda, unterhalb der schneebedeckten Gipfel des Großen Kaukasus. Es bietet zeitgemäße Zimmer, eine Lounge mit Billardtisch, ein Restaurant mit Café, ein Frühstücksbuffet und eine Dachterrasse mit Blick auf den Ort und die Berge.",
+    "amenities": ["Frühstücksbuffet", "Restaurant & Café", "Dachterrasse", "Kostenlose Parkplätze"],
+    "locationHighlights": ["In der Straße des 9. April in Stepanzminda", "Bergblick von der Dachterrasse"],
+    "imageAlts": [
+      "Backsteinfassade mit Hotelschriftzug vor schneebedeckten Bergen im Hotel Memoir Kazbegi in Stepanzminda, Georgien",
+      "Lounge mit Ledersesseln und Billardtisch im Hotel Memoir Kazbegi in Stepanzminda, Georgien",
+      "Zweibettzimmer mit Schreibtisch und Fernseher im Hotel Memoir Kazbegi in Stepanzminda, Georgien",
+      "Gästebadezimmer mit Glasdusche und Standwaschbecken im Hotel Memoir Kazbegi in Stepanzminda, Georgien",
+      "Frühstücksbuffet mit warmen Gerichten, Käse und Aufschnitt im Hotel Memoir Kazbegi in Stepanzminda, Georgien",
+      "Dachterrasse mit Korbsesseln und Bergblick im Hotel Memoir Kazbegi in Stepanzminda, Georgien"
+    ]
+  },
   "Hotel Horizon": {
     "description": "Ein preisgünstiges Hotel im Gästehausstil in Stepanzminda mit einfachen, sauberen Zimmern und echter georgischer Herzlichkeit. Das Hotel Horizon eignet sich für Reisende, die die Region Kasbegi ohne großen Aufwand erkunden möchten, mit hausgemachter Küche und freundlicher Atmosphäre.",
     "amenities": ["Kostenloses WLAN", "Hausgemachte Mahlzeiten", "Zentralheizung", "Kostenlose Parkplätze", "Gartenterrasse"],

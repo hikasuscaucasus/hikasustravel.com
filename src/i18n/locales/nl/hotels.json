@@ -389,6 +389,19 @@
       "Badkamer met moderne voorzieningen in Northgate Hotel in Stepantsminda"
     ]
   },
+  "Hotel Memoir Kazbegi": {
+    "description": "Een modern hotel van baksteen en glas aan de 9 Aprilstraat in Stepantsminda, onder de besneeuwde toppen van de Grote Kaukasus. Het heeft eigentijdse kamers, een lounge met poolbiljart, een restaurant en café, een ontbijtbuffet en een dakterras met uitzicht op het stadje en de bergen.",
+    "amenities": ["Ontbijtbuffet", "Restaurant en café", "Dakterras", "Gratis parkeren"],
+    "locationHighlights": ["Aan de 9 Aprilstraat in Stepantsminda", "Bergzicht vanaf het dakterras"],
+    "imageAlts": [
+      "Bakstenen gevel met hotelnaam onder besneeuwde bergen bij Hotel Memoir Kazbegi in Stepantsminda, Georgië",
+      "Lounge met leren fauteuils en poolbiljart in Hotel Memoir Kazbegi in Stepantsminda, Georgië",
+      "Tweepersoonskamer met bureau en tv in Hotel Memoir Kazbegi in Stepantsminda, Georgië",
+      "Badkamer met glazen douche en wastafel op voet in Hotel Memoir Kazbegi in Stepantsminda, Georgië",
+      "Ontbijtbuffet met warme gerechten, kaas en vleeswaren in Hotel Memoir Kazbegi in Stepantsminda, Georgië",
+      "Dakterras met rieten fauteuils en bergzicht bij Hotel Memoir Kazbegi in Stepantsminda, Georgië"
+    ]
+  },
   "Hotel Horizon": {
     "description": "Een voordelig hotel in gastenverblijfstijl in Stepantsminda met eenvoudige, schone kamers en oprechte Georgische hartelijkheid. Hotel Horizon is geschikt voor reizigers die de regio Kazbegi willen verkennen zonder veel uit te geven, met huisgemaakte maaltijden en een gemoedelijke sfeer.",
     "amenities": ["Gratis wifi", "Huisgemaakte maaltijden", "Centrale verwarming", "Gratis parkeren", "Tuinterras"],

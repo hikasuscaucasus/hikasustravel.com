@@ -389,6 +389,19 @@
       "Baño con equipamiento moderno del Northgate Hotel en Stepantsminda"
     ]
   },
+  "Hotel Memoir Kazbegi": {
+    "description": "Un hotel moderno de ladrillo y cristal en la calle 9 de Abril de Stepantsminda, al pie de las cumbres nevadas del Gran Cáucaso. Ofrece habitaciones contemporáneas, un salón con mesa de billar, restaurante y cafetería, desayuno buffet y una terraza en la azotea con vistas al pueblo y a las montañas.",
+    "amenities": ["Desayuno buffet", "Restaurante y cafetería", "Terraza en la azotea", "Aparcamiento gratuito"],
+    "locationHighlights": ["En la calle 9 de Abril de Stepantsminda", "Vistas a las montañas desde la terraza de la azotea"],
+    "imageAlts": [
+      "Fachada de ladrillo con el letrero del hotel bajo montañas nevadas en el Hotel Memoir Kazbegi en Stepantsminda, Georgia",
+      "Salón con sillones de cuero y mesa de billar en el Hotel Memoir Kazbegi en Stepantsminda, Georgia",
+      "Habitación con dos camas, escritorio y televisor en el Hotel Memoir Kazbegi en Stepantsminda, Georgia",
+      "Baño con ducha de cristal y lavabo de pie en el Hotel Memoir Kazbegi en Stepantsminda, Georgia",
+      "Desayuno buffet con platos calientes, quesos y embutidos en el Hotel Memoir Kazbegi en Stepantsminda, Georgia",
+      "Terraza en la azotea con sillones de mimbre y vistas a las montañas en el Hotel Memoir Kazbegi en Stepantsminda, Georgia"
+    ]
+  },
   "Hotel Horizon": {
     "description": "Un hotel económico de estilo casa de huéspedes en Stepantsminda, con habitaciones sencillas y limpias y una hospitalidad georgiana genuina. El Hotel Horizon es ideal para viajeros que quieran explorar la región de Kazbegi sin gastar de más, con comida casera y un ambiente cercano.",
     "amenities": ["Wi-Fi gratuito", "Comidas caseras", "Calefacción central", "Aparcamiento gratuito", "Terraza ajardinada"],

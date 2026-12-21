@@ -933,3 +933,16 @@ Source: `Images for tours/Hotels/Makmani Boutique Hotel` (owner-supplied). Conve
 | Makmani Boutique Hotel | Room | `makmani-boutique-hotel-room.webp` | 1024x679 |
 | Makmani Boutique Hotel | Bathroom | `makmani-boutique-hotel-bathroom.webp` | 1024x683 |
 | Makmani Boutique Hotel | Breakfast | `makmani-boutique-hotel-breakfast.webp` | 1024x683 |
+
+## Hotel Memoir Kazbegi gallery added 2026-12-21 (owner-supplied photos)
+
+Source: `Images for tours/Hotels/Hotel Memoir Kazbegi` (owner-supplied). Converted to WebP q82 at source width (no upscaling, no colour grading, no scene edits). Replaces Northgate on the three Caucasus group tours only; Northgate stays on every other tour. Description/amenities/location facts are original Hikasus wording based on public listings (9 April Street, Stepantsminda; rooftop terrace with mountain views; restaurant and café; buffet breakfast; free parking). Star rating deliberately omitted: listings disagree (3.5 vs 4).
+
+| Hotel | Category | Local file | Size |
+|---|---|---|---|
+| Hotel Memoir Kazbegi | Exterior | `hotel-memoir-kazbegi-exterior.webp` | 1024x683 |
+| Hotel Memoir Kazbegi | Lobby (lounge) | `hotel-memoir-kazbegi-lobby.webp` | 1024x576 |
+| Hotel Memoir Kazbegi | Room | `hotel-memoir-kazbegi-room.webp` | 1024x683 |
+| Hotel Memoir Kazbegi | Bathroom | `hotel-memoir-kazbegi-bathroom.webp` | 512x768 |
+| Hotel Memoir Kazbegi | Breakfast | `hotel-memoir-kazbegi-breakfast.webp` | 1024x683 |
+| Hotel Memoir Kazbegi | Terrace | `hotel-memoir-kazbegi-terrace.webp` | 1024x576 |

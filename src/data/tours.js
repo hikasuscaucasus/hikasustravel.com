@@ -182,7 +182,7 @@ export const tours = [
       },
       {
         "city": "Kazbegi (1 night)",
-        "hotel": "Northgate"
+        "hotel": "Hotel Memoir Kazbegi"
       },
       {
         "city": "Yerevan (3 nights)",
@@ -1299,7 +1299,7 @@ export const tours = [
       },
       {
         "city": "Kazbegi (1 night)",
-        "hotel": "Northgate"
+        "hotel": "Hotel Memoir Kazbegi"
       }
     ],
     "pricing": [],
@@ -2137,7 +2137,7 @@ export const tours = [
       },
       {
         "city": "Kazbegi (1 night)",
-        "hotel": "Northgate"
+        "hotel": "Hotel Memoir Kazbegi"
       },
       {
         "city": "Yerevan (3 nights)",

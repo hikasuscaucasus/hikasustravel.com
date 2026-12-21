@@ -389,6 +389,19 @@
       "Koupelna s moderním vybavením v hotelu Northgate Hotel ve Stepancmindě"
     ]
   },
+  "Hotel Memoir Kazbegi": {
+    "description": "Moderní hotel z cihel a skla v ulici 9. dubna ve Stepancmindě, pod zasněženými vrcholy Velkého Kavkazu. Nabízí moderní pokoje, salonek s kulečníkovým stolem, restauraci s kavárnou, snídaňový bufet a střešní terasu s výhledem na městečko a hory.",
+    "amenities": ["Snídaňový bufet", "Restaurace a kavárna", "Střešní terasa", "Parkování zdarma"],
+    "locationHighlights": ["V ulici 9. dubna ve Stepancmindě", "Výhled na hory ze střešní terasy"],
+    "imageAlts": [
+      "Cihlová fasáda s nápisem hotelu před zasněženými horami v hotelu Hotel Memoir Kazbegi ve Stepancmindě, Gruzie",
+      "Salonek s koženými křesly a kulečníkovým stolem v hotelu Hotel Memoir Kazbegi ve Stepancmindě, Gruzie",
+      "Pokoj se dvěma lůžky, psacím stolem a televizí v hotelu Hotel Memoir Kazbegi ve Stepancmindě, Gruzie",
+      "Koupelna se skleněným sprchovým koutem a umyvadlem na noze v hotelu Hotel Memoir Kazbegi ve Stepancmindě, Gruzie",
+      "Snídaňový bufet s teplými pokrmy, sýry a uzeninami v hotelu Hotel Memoir Kazbegi ve Stepancmindě, Gruzie",
+      "Střešní terasa s ratanovými křesly a výhledem na hory v hotelu Hotel Memoir Kazbegi ve Stepancmindě, Gruzie"
+    ]
+  },
   "Hotel Horizon": {
     "description": "Cenově dostupný hotel penzionového typu ve Stepancmindě s jednoduchými čistými pokoji a upřímnou gruzínskou vřelostí. Hotel Horizon se hodí pro cestovatele, kteří chtějí prozkoumat region Kazbegi bez velkých výdajů, s domácí kuchyní a přátelskou atmosférou.",
     "amenities": ["Wi-Fi zdarma", "Domácí jídla", "Ústřední topení", "Parkování zdarma", "Zahradní terasa"],

@@ -572,6 +572,28 @@ const hotelData = {
       'Views of the Greater Caucasus range',
     ],
   },
+  'Hotel Memoir Kazbegi': {
+    // Owner-supplied photos (Images for tours/Hotels/Hotel Memoir Kazbegi), shown in this order.
+    images: [
+      { src: '/images/hotels/hotel-memoir-kazbegi-exterior.webp', alt: 'Brick facade with the hotel sign below snow-capped mountains at Hotel Memoir Kazbegi in Stepantsminda, Georgia', category: 'Exterior' },
+      { src: '/images/hotels/hotel-memoir-kazbegi-lobby.webp', alt: 'Lounge with leather armchairs and a pool table at Hotel Memoir Kazbegi in Stepantsminda, Georgia', category: 'Lobby' },
+      { src: '/images/hotels/hotel-memoir-kazbegi-room.webp', alt: 'Twin guest room with a work desk and a TV at Hotel Memoir Kazbegi in Stepantsminda, Georgia', category: 'Room' },
+      { src: '/images/hotels/hotel-memoir-kazbegi-bathroom.webp', alt: 'Guest bathroom with a glass shower and a pedestal sink at Hotel Memoir Kazbegi in Stepantsminda, Georgia', category: 'Bathroom' },
+      { src: '/images/hotels/hotel-memoir-kazbegi-breakfast.webp', alt: 'Breakfast buffet with hot dishes, cheeses and cold cuts at Hotel Memoir Kazbegi in Stepantsminda, Georgia', category: 'Breakfast' },
+      { src: '/images/hotels/hotel-memoir-kazbegi-terrace.webp', alt: 'Rooftop terrace with wicker armchairs and mountain views at Hotel Memoir Kazbegi in Stepantsminda, Georgia', category: 'Terrace' },
+    ],
+    description: 'A modern brick-and-glass hotel on 9 April Street in Stepantsminda, set below the snow-capped peaks of the Greater Caucasus. It has contemporary rooms, a lounge with a pool table, a restaurant and café, a buffet breakfast and a rooftop terrace with views over the town and the mountains.',
+    amenities: [
+      { icon: 'breakfast', label: 'Buffet Breakfast' },
+      { icon: 'restaurant', label: 'Restaurant & Café' },
+      { icon: 'terrace', label: 'Rooftop Terrace' },
+      { icon: 'parking', label: 'Free Parking' },
+    ],
+    locationHighlights: [
+      'On 9 April Street in Stepantsminda',
+      'Mountain views from the rooftop terrace',
+    ],
+  },
   'Hotel Horizon': {
     images: [
       { src: '/images/hotels/hotel-horizon.jpg', alt: 'Hotel Horizon building exterior in Stepantsminda with mountain scenery, Kazbegi', category: 'Exterior' },
