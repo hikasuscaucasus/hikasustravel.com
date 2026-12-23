@@ -120,6 +120,13 @@ export const destinationCountries = [
   },
 ]
 
+const tourCountryLinks = () => [
+  { to: '/tours/caucasus', labelKey: 'nav.toursCaucasus', published: true },
+  { to: '/tours/georgia', labelKey: 'nav.toursGeorgia', published: true },
+  { to: '/tours/armenia', labelKey: 'nav.toursArmenia', published: true },
+  { to: '/tours/azerbaijan', labelKey: 'nav.toursAzerbaijan', published: true },
+]
+
 export const navLinks = [
   { to: '/about-us', labelKey: 'nav.aboutUs' },
   {
@@ -129,12 +136,15 @@ export const navLinks = [
     // Caucasus first: it is the broader multi-country offering. Georgia has
     // no dedicated /georgia hub of its own the way Armenia/Azerbaijan do, so
     // it reuses the same /tours/<country> hub template as the other three.
+    //
+    // Two levels, like Destinations: Private Tours / Group Tours at level 1
+    // (each links to its own listing page, caret opens the flyout), the four
+    // country tour hubs at level 2. The /tours/<country> hubs list both private
+    // tours and scheduled group departures, so both flyouts point at them.
     labelKey: 'nav.tours',
-    children: [
-      { to: '/tours/caucasus', labelKey: 'nav.toursCaucasus' },
-      { to: '/tours/georgia', labelKey: 'nav.toursGeorgia' },
-      { to: '/tours/armenia', labelKey: 'nav.toursArmenia' },
-      { to: '/tours/azerbaijan', labelKey: 'nav.toursAzerbaijan' },
+    countries: [
+      { id: 'private-tours', labelKey: 'nav.privateTours', published: true, hubPath: '/private-tours', regions: tourCountryLinks() },
+      { id: 'group-tours', labelKey: 'nav.groupTours', published: true, hubPath: '/group-tours', regions: tourCountryLinks() },
     ],
   },
   {
