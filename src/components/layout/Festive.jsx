@@ -58,6 +58,16 @@ function garlandGeometry(w) {
 
 const pad = (v) => String(v).padStart(2, '0')
 
+// SEASONAL snow-covered ground strip, placed above <Footer /> in Layout.jsx
+export function FestiveGround() {
+  const [on, setOn] = useState(false)
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setOn(true)
+  }, [])
+  return on ? <div className="festive-ground" aria-hidden="true" /> : null
+}
+
 export default function Festive() {
   const { lang } = useParams()
   const [mounted, setMounted] = useState(false)
