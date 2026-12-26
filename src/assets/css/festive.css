@@ -31,7 +31,7 @@
 }
 .festive__count {
   position: fixed; left: 16px; bottom: 20px; z-index: 9992; pointer-events: auto;
-  background: linear-gradient(135deg, #7a1424, #b0213a); border: 2px solid #c8a24a; border-radius: 999px;
+  background: linear-gradient(135deg, #14532d, #1f7a46); border: 2px solid #c8a24a; border-radius: 999px;
   box-shadow: 0 6px 20px rgba(0,0,0,.28), 0 0 18px rgba(255,213,74,.25);
   padding-right: 26px;
 }
