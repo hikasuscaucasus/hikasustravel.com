@@ -5,6 +5,7 @@ import Footer from './Footer'
 import BackToTop from './BackToTop'
 import ScrollToTop from './ScrollToTop'
 import WhatsAppButton from './WhatsAppButton'
+import Festive from './Festive' // SEASONAL, remove after New Year
 
 export default function Layout() {
   const location = useLocation()
@@ -42,6 +43,7 @@ export default function Layout() {
   return (
     <>
       <ScrollToTop />
+      <Festive />
       <Header variant={isTaxiPage ? 'taxi' : 'default'} />
       <main>
         {/* Page components are code-split (see App.jsx). The boundary sits here

@@ -1,0 +1,43 @@
+/* SEASONAL Christmas / New Year 2026-27 -- temporary; see Festive.jsx for removal. */
+.festive { pointer-events: none; }
+.festive__snow {
+  position: fixed; inset: 0; width: 100vw; height: 100vh;
+  z-index: 9990; pointer-events: none;
+}
+.festive__lights {
+  position: fixed; top: 0; left: 0; right: 0; height: 26px; z-index: 9991;
+  display: flex; justify-content: space-between; padding: 0 1%;
+  pointer-events: none; overflow: hidden;
+}
+.festive__lights::before {
+  content: ''; position: absolute; top: 4px; left: -2%; right: -2%; height: 14px;
+  border-top: 2px solid rgba(40,40,40,.55); border-radius: 50%;
+}
+.festive__bulb {
+  position: relative; width: 8px; height: 12px; margin-top: 9px;
+  background: var(--c); border-radius: 50% 50% 55% 55%;
+  box-shadow: 0 0 8px 2px var(--c);
+  animation: festive-twinkle 1.6s ease-in-out infinite; animation-delay: var(--d);
+}
+.festive__bulb::before {
+  content: ''; position: absolute; left: 2px; top: -4px; width: 4px; height: 4px;
+  background: #555; border-radius: 1px;
+}
+.festive__bulb:nth-child(odd) { margin-top: 13px; }
+@keyframes festive-twinkle { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+.festive__toast {
+  position: fixed; left: 50%; bottom: 84px; z-index: 9992;
+  transform: translate(-50%, 24px); opacity: 0; visibility: hidden;
+  max-width: min(92vw, 520px); padding: 11px 38px 11px 18px;
+  background: #1f5f3a; color: #fff; border: 2px solid #c8a24a; border-radius: 999px;
+  font-size: 14px; line-height: 1.35; text-align: center;
+  box-shadow: 0 6px 22px rgba(0,0,0,.25);
+  transition: opacity .5s, transform .5s, visibility .5s;
+}
+.festive__toast.is-on { opacity: 1; transform: translate(-50%, 0); visibility: visible; pointer-events: auto; }
+.festive__x {
+  position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+  background: none; border: 0; color: #fff; font-size: 20px; line-height: 1; cursor: pointer;
+}
+@media (max-width: 700px) { .festive__bulb:nth-child(3n) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .festive__bulb { animation: none; } .festive__toast { transition: none; } }
