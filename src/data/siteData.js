@@ -120,11 +120,11 @@ export const destinationCountries = [
   },
 ]
 
-const tourCountryLinks = () => [
-  { to: '/tours/caucasus', labelKey: 'nav.toursCaucasus', published: true },
-  { to: '/tours/georgia', labelKey: 'nav.toursGeorgia', published: true },
-  { to: '/tours/armenia', labelKey: 'nav.toursArmenia', published: true },
-  { to: '/tours/azerbaijan', labelKey: 'nav.toursAzerbaijan', published: true },
+const tourCountryLinks = (query = '') => [
+  { to: '/tours/caucasus' + query, labelKey: 'nav.toursCaucasus', published: true },
+  { to: '/tours/georgia' + query, labelKey: 'nav.toursGeorgia', published: true },
+  { to: '/tours/armenia' + query, labelKey: 'nav.toursArmenia', published: true },
+  { to: '/tours/azerbaijan' + query, labelKey: 'nav.toursAzerbaijan', published: true },
 ]
 
 export const navLinks = [
@@ -143,8 +143,8 @@ export const navLinks = [
     // tours and scheduled group departures, so both flyouts point at them.
     labelKey: 'nav.tours',
     countries: [
-      { id: 'private-tours', labelKey: 'nav.privateTours', published: true, hubPath: '/private-tours', regions: tourCountryLinks() },
-      { id: 'group-tours', labelKey: 'nav.groupTours', published: true, hubPath: '/group-tours', regions: tourCountryLinks() },
+      { id: 'private-tours', labelKey: 'nav.privateTours', published: true, hubPath: '/private-tours', regions: tourCountryLinks('?type=private') },
+      { id: 'group-tours', labelKey: 'nav.groupTours', published: true, hubPath: '/group-tours', regions: tourCountryLinks('?type=group') },
     ],
   },
   {

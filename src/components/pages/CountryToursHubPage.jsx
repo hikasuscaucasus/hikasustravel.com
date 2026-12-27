@@ -1,4 +1,5 @@
 import { useContext, useEffect, useMemo } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import CardImage from '../shared/CardImage'
 import FadeUp from '../shared/FadeUp'
 import Breadcrumbs from '../shared/Breadcrumbs'
@@ -13,7 +14,7 @@ import useLang from '../../i18n/useLang'
 import { I18nContext } from '../../i18n/I18nContext'
 import useSEO from '../../hooks/useSEO'
 import { getSEO } from '../../data/seoData'
-import { primaryToursFor, combinedToursCovering, tourHubRobots } from '../../data/tours'
+import { primaryToursFor, combinedToursCovering, groupToursCovering, tourHubRobots } from '../../data/tours'
 import { tourHubById } from '../../data/tourHubs'
 import { groupToursByDuration } from '../../data/tourDurationBands'
 
@@ -80,8 +81,18 @@ export default function CountryToursHubPage({ country }) {
     // Array.prototype.sort is stable: equal-length tours keep registry order.
     return hub.sortPrivateByDuration ? [...list].sort((a, b) => a.days - b.days) : list
   }, [primary, hub])
-  const groupTours = useMemo(() => primary.filter((tour) => tour.type === 'group'), [primary])
-  const combined = useMemo(() => combinedToursCovering(country), [country])
+  // ?type=group (navbar "Group Tours" flyout): group departures only, including
+  // multi-country ones that pass through this country. ?type=private: private
+  // only. No param: the full hub, as before.
+  const [searchParams] = useSearchParams()
+  const typeFilter = searchParams.get('type')
+  const groupOnly = typeFilter === 'group'
+  const privateOnly = typeFilter === 'private'
+  const groupTours = useMemo(
+    () => (groupOnly ? groupToursCovering(country) : primary.filter((tour) => tour.type === 'group')),
+    [primary, country, groupOnly],
+  )
+  const combined = useMemo(() => (groupOnly ? [] : combinedToursCovering(country)), [country, groupOnly])
 
   const bands = useMemo(() => (
     privateTours.length >= BANDS_FROM
@@ -146,9 +157,9 @@ export default function CountryToursHubPage({ country }) {
             <p>{t(hub.introKey)}</p>
           </FadeUp>
 
-          {primary.length > 0 ? (
+          {primary.length > 0 || groupTours.length > 0 ? (
             <FadeUp>
-              <p className="tour-hub__count">{tCount('tour.countLabel', primary.length)}</p>
+              <p className="tour-hub__count">{tCount('tour.countLabel', groupOnly ? groupTours.length : privateOnly ? privateTours.length : primary.length)}</p>
             </FadeUp>
           ) : (
             <>
@@ -167,7 +178,7 @@ export default function CountryToursHubPage({ country }) {
         </div>
       </section>
 
-      {privateTours.length > 0 && (
+      {!groupOnly && privateTours.length > 0 && (
         <>
           {/* Starting-point / category chips — only the collections whose
               tours all belong to this hub (Georgia's eight today; a country
@@ -198,7 +209,7 @@ export default function CountryToursHubPage({ country }) {
       {/* Scheduled group departures — same block/markup as the homepage.
           Only this hub's own group tours (primary classification), so a
           future Armenia or Caucasus departure appears on its own hub. */}
-      {groupTours.length > 0 && (
+      {!privateOnly && groupTours.length > 0 && (
         <section className="home-items">
           <div className="tour-listing" style={{ background: 'none', maxWidth: '1600px' }}>
             <FadeUp>

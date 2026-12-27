@@ -32266,6 +32266,13 @@ export const tourHubRobots = (country) =>
 // decides a hub's indexability/sitemap presence: a hub whose only content is a
 // combined tour still has a real tour to show.
 export const primaryToursFor = (country) => tours.filter((t) => tourCountry(t) === country)
+// Every scheduled group tour that serves a country: the ones whose primary hub
+// it is plus the multi-country ones passing through it. Feeds the "Group
+// Tours" navbar flyout (/tours/<country>?type=group).
+export const groupToursCovering = (country) => tours.filter((t) => t.type === 'group' && (
+  tourCountry(t) === country
+  || (t.areaServed || []).some((a) => a.toLowerCase() === country)
+))
 export const combinedToursCovering = (country) => (country === 'caucasus'
   ? []
   : tours.filter((t) => t.country === 'caucasus' && (t.areaServed || []).some((a) => a.toLowerCase() === country)))
