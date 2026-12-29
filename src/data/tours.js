@@ -104,7 +104,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Baku",
-        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Baku City Tour",
@@ -1237,7 +1237,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Baku",
-        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Baku City Tour",
@@ -2083,7 +2083,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Tbilisi – Transfer to Telavi",
-        "content": "<p>You'll be met at Tbilisi Shota Rustaveli International Airport by your Georgian guide and driver and transferred east to Telavi, the main town of Kakheti, Georgia's wine region — a drive of around two hours. Check-in is from 14:00. The rest of the day is free. Overnight stay in Telavi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to Telavi and hotel check-in;</li><li>Free time in Telavi;</li><li>Overnight stay in Telavi.</li><li><strong>Driving duration:</strong> 2 hours</li></ul>"
+        "content": "<p>You'll be met at Tbilisi Shota Rustaveli International Airport by your Georgian guide and driver and transferred east to Telavi, the main town of Kakheti, Georgia's wine region — a drive of around two hours. Check-in is from 15:00. The rest of the day is free. Overnight stay in Telavi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to Telavi and hotel check-in;</li><li>Free time in Telavi;</li><li>Overnight stay in Telavi.</li><li><strong>Driving duration:</strong> 2 hours</li></ul>"
       },
       {
         "title": "Day 2: Telavi – Batonistsikhe – Vardisubani – Local Winery – Telavi",
@@ -5298,7 +5298,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Tbilisi",
-        "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Tbilisi City Tour",
@@ -6370,7 +6370,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Kutaisi",
-        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Kutaisi City Tour – Gelati Monastery – Motsameta Monastery",
@@ -7592,7 +7592,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1 — Arrival in Tbilisi",
-        "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2 — Tbilisi – Gudauri",
@@ -11295,7 +11295,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1 — Arrival in Kutaisi",
-        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free to rest before heading up to the mountains in the morning. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free to rest before heading up to the mountains in the morning. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2 — Kutaisi – Gudauri",
@@ -11409,7 +11409,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Kutaisi",
-        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Kutaisi City Tour – Gelati Monastery – Motsameta Monastery",
@@ -15936,7 +15936,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Kutaisi",
-        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 14:00. The day ends with a welcome dinner of Georgian food and local wine. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Welcome dinner in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 15:00. The day ends with a welcome dinner of Georgian food and local wine. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Welcome dinner in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Kutaisi City Tour – Gelati Monastery – Motsameta Monastery",
@@ -17449,7 +17449,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1 — Arrival in Kutaisi",
-        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free to rest before heading up to the mountains in the morning. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free to rest before heading up to the mountains in the morning. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2 — Kutaisi – Gudauri",
@@ -18925,7 +18925,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Kutaisi",
-        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Kutaisi International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Kutaisi.</p><ul><li>Arrival at Kutaisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Kutaisi;</li><li>Overnight stay in Kutaisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Kutaisi City Tour – Gelati Monastery – Motsameta Monastery",
@@ -21939,7 +21939,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Tbilisi",
-        "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Tbilisi International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Tbilisi.</p><ul><li>Arrival at Tbilisi International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Tbilisi City Tour",
@@ -23461,7 +23461,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival and City Tour in Tbilisi",
-        "content": "<p>You'll be met at the airport and taken to your hotel. Check-in is from 14:00, so if you arrive earlier, we'll begin the city tour first and settle you in afterwards. Either way, the tour starts at Holy Trinity Cathedral — Sameba — one of the largest Orthodox churches in the world, rising above the city. From there you'll visit the clifftop Metekhi church, perched above the river, then ride the cable car up to the Narikala fortress for the view over the whole of Tbilisi. Walking down from the fortress, you'll pass through <a href=\"/en/georgia/tbilisi/abanotubani-sulfur-baths\" data-internal=\"/georgia/tbilisi/abanotubani-sulfur-baths\" class=\"entity-link\">Abanotubani</a>, the district of brick-domed sulfur bathhouses the city was built on and named after, then wander the Old Town lanes to the leaning clock tower of the <a href=\"/en/georgia/tbilisi/rezo-gabriadze-marionette-theatre\" data-internal=\"/georgia/tbilisi/rezo-gabriadze-marionette-theatre\" class=\"entity-link\">Rezo Gabriadze theatre</a>. After the tour, you'll have free time until the evening. The day ends with a welcome dinner of Georgian food and local wine.</p><ul><li>Arrival in Tbilisi and hotel check-in;</li><li>Visit Holy Trinity Cathedral (Sameba);</li><li>See Metekhi Church;</li><li>Ride the cable car to Narikala Fortress;</li><li>Walk through the Abanotubani sulfur bath district;</li><li>See the Rezo Gabriadze Theatre clock tower;</li><li>Walk across the Peace Bridge;</li><li>Welcome dinner in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at the airport and taken to your hotel. Check-in is from 15:00, so if you arrive earlier, we'll begin the city tour first and settle you in afterwards. Either way, the tour starts at Holy Trinity Cathedral — Sameba — one of the largest Orthodox churches in the world, rising above the city. From there you'll visit the clifftop Metekhi church, perched above the river, then ride the cable car up to the Narikala fortress for the view over the whole of Tbilisi. Walking down from the fortress, you'll pass through <a href=\"/en/georgia/tbilisi/abanotubani-sulfur-baths\" data-internal=\"/georgia/tbilisi/abanotubani-sulfur-baths\" class=\"entity-link\">Abanotubani</a>, the district of brick-domed sulfur bathhouses the city was built on and named after, then wander the Old Town lanes to the leaning clock tower of the <a href=\"/en/georgia/tbilisi/rezo-gabriadze-marionette-theatre\" data-internal=\"/georgia/tbilisi/rezo-gabriadze-marionette-theatre\" class=\"entity-link\">Rezo Gabriadze theatre</a>. After the tour, you'll have free time until the evening. The day ends with a welcome dinner of Georgian food and local wine.</p><ul><li>Arrival in Tbilisi and hotel check-in;</li><li>Visit Holy Trinity Cathedral (Sameba);</li><li>See Metekhi Church;</li><li>Ride the cable car to Narikala Fortress;</li><li>Walk through the Abanotubani sulfur bath district;</li><li>See the Rezo Gabriadze Theatre clock tower;</li><li>Walk across the Peace Bridge;</li><li>Welcome dinner in Tbilisi;</li><li>Overnight stay in Tbilisi.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Tbilisi – Uplistsikhe – Gori Stalin Museum – Tbilisi",
@@ -25062,7 +25062,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Baku",
-        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Baku City Tour",
@@ -26204,7 +26204,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Baku",
-        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 2:00 p.m. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 3:00 p.m. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Baku City Tour",
@@ -27606,7 +27606,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Baku",
-        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 2:00 p.m. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 3:00 p.m. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Baku City Tour",
@@ -29824,7 +29824,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Yerevan",
-        "content": "<p>You'll be met at Zvartnots International Airport and transferred to your hotel in Yerevan. Check-in is from 14:00; if you land earlier, the rest of the day is free until your room is ready. Overnight stay in Yerevan.</p><ul><li>Arrival at Zvartnots International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Yerevan;</li><li>Overnight stay in Yerevan.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Zvartnots International Airport and transferred to your hotel in Yerevan. Check-in is from 15:00; if you land earlier, the rest of the day is free until your room is ready. Overnight stay in Yerevan.</p><ul><li>Arrival at Zvartnots International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Yerevan;</li><li>Overnight stay in Yerevan.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Yerevan City Tour – Echmiadzin – Zvartnots",
@@ -30196,7 +30196,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival and City Tour in Yerevan",
-        "content": "<p>You'll be met at Zvartnots International Airport and transferred to your hotel in Yerevan. Check-in is from 14:00; if you arrive earlier, the city tour may begin first and you'll settle into your room afterwards. The tour covers central Yerevan: <a href=\"/en/armenia/yerevan/republic-square\" data-internal=\"/armenia/yerevan/republic-square\" class=\"entity-link\">Republic Square</a> and the <a href=\"/en/armenia/yerevan/cascade-monument\" data-internal=\"/armenia/yerevan/cascade-monument\" class=\"entity-link\">Cascade</a> — both with views toward Mount Ararat on a clear day — the Opera House and Freedom Square, the Matenadaran's collection of ancient manuscripts, and Victory Park, home to the Mother Armenia monument on the hillside above the Cascade. The day ends with a welcome dinner of Armenian food and local wine.</p><ul><li>Arrival at Zvartnots International Airport;</li><li>Transfer to hotel and check-in;</li><li>City tour: Republic Square, the Cascade, the Opera House and Freedom Square;</li><li>Visit the Matenadaran;</li><li>Victory Park and the Mother Armenia monument;</li><li>Welcome dinner in Yerevan;</li><li>Overnight stay in Yerevan.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Zvartnots International Airport and transferred to your hotel in Yerevan. Check-in is from 15:00; if you arrive earlier, the city tour may begin first and you'll settle into your room afterwards. The tour covers central Yerevan: <a href=\"/en/armenia/yerevan/republic-square\" data-internal=\"/armenia/yerevan/republic-square\" class=\"entity-link\">Republic Square</a> and the <a href=\"/en/armenia/yerevan/cascade-monument\" data-internal=\"/armenia/yerevan/cascade-monument\" class=\"entity-link\">Cascade</a> — both with views toward Mount Ararat on a clear day — the Opera House and Freedom Square, the Matenadaran's collection of ancient manuscripts, and Victory Park, home to the Mother Armenia monument on the hillside above the Cascade. The day ends with a welcome dinner of Armenian food and local wine.</p><ul><li>Arrival at Zvartnots International Airport;</li><li>Transfer to hotel and check-in;</li><li>City tour: Republic Square, the Cascade, the Opera House and Freedom Square;</li><li>Visit the Matenadaran;</li><li>Victory Park and the Mother Armenia monument;</li><li>Welcome dinner in Yerevan;</li><li>Overnight stay in Yerevan.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Yerevan – Echmiadzin – Zvartnots – Sardarapat – Yerevan",
@@ -30608,7 +30608,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival and City Tour in Yerevan",
-        "content": "<p>You'll be met at Zvartnots International Airport and transferred to your hotel in Yerevan. Check-in is from 14:00; if you arrive earlier, the city tour may begin first and you'll settle into your room afterwards. The tour covers central Yerevan: <a href=\"/en/armenia/yerevan/republic-square\" data-internal=\"/armenia/yerevan/republic-square\" class=\"entity-link\">Republic Square</a> and the <a href=\"/en/armenia/yerevan/cascade-monument\" data-internal=\"/armenia/yerevan/cascade-monument\" class=\"entity-link\">Cascade</a> — both with views toward Mount Ararat on a clear day — the Opera House and Freedom Square, the Matenadaran's collection of ancient manuscripts, and Victory Park, home to the Mother Armenia monument on the hillside above the Cascade. The day ends with a welcome dinner of Armenian food and local wine.</p><ul><li>Arrival at Zvartnots International Airport;</li><li>Transfer to hotel and check-in;</li><li>City tour: Republic Square, the Cascade, the Opera House and Freedom Square;</li><li>Visit the Matenadaran;</li><li>Victory Park and the Mother Armenia monument;</li><li>Welcome dinner in Yerevan;</li><li>Overnight stay in Yerevan.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Zvartnots International Airport and transferred to your hotel in Yerevan. Check-in is from 15:00; if you arrive earlier, the city tour may begin first and you'll settle into your room afterwards. The tour covers central Yerevan: <a href=\"/en/armenia/yerevan/republic-square\" data-internal=\"/armenia/yerevan/republic-square\" class=\"entity-link\">Republic Square</a> and the <a href=\"/en/armenia/yerevan/cascade-monument\" data-internal=\"/armenia/yerevan/cascade-monument\" class=\"entity-link\">Cascade</a> — both with views toward Mount Ararat on a clear day — the Opera House and Freedom Square, the Matenadaran's collection of ancient manuscripts, and Victory Park, home to the Mother Armenia monument on the hillside above the Cascade. The day ends with a welcome dinner of Armenian food and local wine.</p><ul><li>Arrival at Zvartnots International Airport;</li><li>Transfer to hotel and check-in;</li><li>City tour: Republic Square, the Cascade, the Opera House and Freedom Square;</li><li>Visit the Matenadaran;</li><li>Victory Park and the Mother Armenia monument;</li><li>Welcome dinner in Yerevan;</li><li>Overnight stay in Yerevan.</li><li><strong>Duration of the tour:</strong> 4-5 hours</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Yerevan – Echmiadzin – Zvartnots – Sardarapat – Yerevan",
@@ -31030,7 +31030,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Yerevan",
-        "content": "<p>You'll be met at Zvartnots International Airport and transferred to your hotel in <a href=\"/en/armenia/yerevan\" data-internal=\"/armenia/yerevan\" class=\"entity-link\">Yerevan</a>. Check-in is from 14:00, and the rest of the day is free to rest or explore at your own pace.</p><ul><li>Arrival at Zvartnots International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Yerevan;</li><li>Overnight stay in Yerevan.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Zvartnots International Airport and transferred to your hotel in <a href=\"/en/armenia/yerevan\" data-internal=\"/armenia/yerevan\" class=\"entity-link\">Yerevan</a>. Check-in is from 15:00, and the rest of the day is free to rest or explore at your own pace.</p><ul><li>Arrival at Zvartnots International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Yerevan;</li><li>Overnight stay in Yerevan.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Yerevan – Echmiadzin – Zvartnots – Yerevan",
@@ -31544,7 +31544,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Baku",
-        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Baku City Tour",
@@ -31907,7 +31907,7 @@ export const tours = [
     "itinerary": [
       {
         "title": "Day 1: Arrival in Baku",
-        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 14:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
+        "content": "<p>You'll be met at Heydar Aliyev International Airport and transferred to your hotel. Check-in is from 15:00. The rest of the day is free. Overnight stay in Baku.</p><ul><li>Arrival at Heydar Aliyev International Airport;</li><li>Transfer to hotel and check-in;</li><li>Free time in Baku;</li><li>Overnight stay in Baku.</li><li><strong>Driving duration:</strong> 30 minutes</li></ul>"
       },
       {
         "title": "Day 2: Baku City Tour",
