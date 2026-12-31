@@ -1,22 +1,22 @@
 {
   "summary": {
-    "today": "2026-10-14",
-    "lastFullAudit": "2026-10-03",
-    "nextFullAudit": "2027-01-01",
-    "daysToAudit": 79,
+    "today": "2026-12-31",
+    "lastFullAudit": "2026-12-31",
+    "nextFullAudit": "2027-03-31",
+    "daysToAudit": 90,
     "auditDue": false,
-    "totalTracked": 48,
+    "totalTracked": 60,
     "byTier": {
       "A": 16,
       "B": 10,
-      "C": 11,
-      "D": 11
+      "C": 16,
+      "D": 18
     },
     "overdue": 0,
     "dueSoon": 0,
-    "neverVerified": 2,
+    "neverVerified": 0,
     "facts": 11,
-    "sources": 21,
+    "sources": 35,
     "blogPublicationDatesChanged": 0,
     "problems": 0
   },
@@ -27,8 +27,8 @@
       "country": "georgia",
       "type": "border-guide",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -37,8 +37,8 @@
       "country": "armenia",
       "type": "border-guide",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -47,8 +47,8 @@
       "country": "azerbaijan",
       "type": "border-guide",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -57,8 +57,8 @@
       "country": "georgia",
       "type": "visa-guide",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -67,8 +67,8 @@
       "country": "armenia",
       "type": "visa-guide",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -77,8 +77,8 @@
       "country": "azerbaijan",
       "type": "visa-guide",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -87,8 +87,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -97,8 +97,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -107,8 +107,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -117,8 +117,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -127,8 +127,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -137,8 +137,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -147,8 +147,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -157,8 +157,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -167,8 +167,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -177,8 +177,8 @@
       "country": "georgia",
       "type": "border-crossing",
       "tier": "A",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -187,8 +187,8 @@
       "country": "georgia",
       "type": "about",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -197,8 +197,8 @@
       "country": "armenia",
       "type": "about",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -207,8 +207,8 @@
       "country": "azerbaijan",
       "type": "about",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -217,8 +217,8 @@
       "country": "georgia",
       "type": "transport-guide",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -227,8 +227,8 @@
       "country": "georgia",
       "type": "transport-guide",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-11",
+      "nextReview": "2027-03-11",
       "state": "OK"
     },
     {
@@ -237,8 +237,8 @@
       "country": "georgia",
       "type": "transport-guide",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -247,8 +247,8 @@
       "country": "georgia",
       "type": "transport-guide",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -257,8 +257,8 @@
       "country": "georgia",
       "type": "practical-guide",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-11",
+      "nextReview": "2027-03-11",
       "state": "OK"
     },
     {
@@ -267,8 +267,8 @@
       "country": "georgia",
       "type": "attraction",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -277,8 +277,8 @@
       "country": "georgia",
       "type": "attraction",
       "tier": "B",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -287,8 +287,8 @@
       "country": "georgia",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-11",
+      "nextReview": "2027-03-11",
       "state": "OK"
     },
     {
@@ -297,8 +297,8 @@
       "country": "armenia",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -307,8 +307,8 @@
       "country": "azerbaijan",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -317,8 +317,8 @@
       "country": "caucasus",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -327,8 +327,58 @@
       "country": "caucasus",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-04",
-      "nextReview": "2027-01-02",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "blog:armenia-in-7-days",
+      "path": "/blog/armenia-in-7-days",
+      "country": "armenia",
+      "type": "blog",
+      "tier": "C",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "blog:georgia-armenia-in-10-days",
+      "path": "/blog/georgia-armenia-in-10-days",
+      "country": "georgia",
+      "type": "blog",
+      "tier": "C",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "blog:georgia-in-7-days",
+      "path": "/blog/georgia-in-7-days",
+      "country": "georgia",
+      "type": "blog",
+      "tier": "C",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "blog:azerbaijan-in-7-days",
+      "path": "/blog/azerbaijan-in-7-days",
+      "country": "azerbaijan",
+      "type": "blog",
+      "tier": "C",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "blog:is-the-caucasus-safe-to-visit-2027",
+      "path": "/blog/is-the-caucasus-safe-to-visit-2027",
+      "country": "caucasus",
+      "type": "blog",
+      "tier": "C",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -337,8 +387,8 @@
       "country": "georgia",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-11",
+      "nextReview": "2027-03-11",
       "state": "OK"
     },
     {
@@ -347,8 +397,8 @@
       "country": "azerbaijan",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-11",
+      "nextReview": "2027-03-11",
       "state": "OK"
     },
     {
@@ -357,8 +407,8 @@
       "country": "armenia",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -367,8 +417,8 @@
       "country": "georgia",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-11",
+      "nextReview": "2027-03-11",
       "state": "OK"
     },
     {
@@ -377,8 +427,8 @@
       "country": "georgia",
       "type": "blog",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -387,8 +437,8 @@
       "country": "georgia",
       "type": "blog-guide",
       "tier": "C",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -397,8 +447,48 @@
       "country": "caucasus",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "tour:13-day-georgia-armenia-tour",
+      "path": "/private-tours/13-day-georgia-armenia-tour",
+      "country": "caucasus",
+      "type": "tour",
+      "tier": "D",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "tour:9-day-georgia-food-wine-tour",
+      "path": "/private-tours/9-day-georgia-food-wine-tour",
+      "country": "georgia",
+      "type": "tour",
+      "tier": "D",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "tour:13-day-azerbaijan-georgia-tour",
+      "path": "/private-tours/13-day-azerbaijan-georgia-tour",
+      "country": "caucasus",
+      "type": "tour",
+      "tier": "D",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "tour:16-day-caucasus-tour",
+      "path": "/private-tours/16-day-caucasus-tour",
+      "country": "caucasus",
+      "type": "tour",
+      "tier": "D",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -407,8 +497,8 @@
       "country": "caucasus",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -417,8 +507,8 @@
       "country": "caucasus",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -427,8 +517,8 @@
       "country": "caucasus",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -437,8 +527,8 @@
       "country": "caucasus",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -447,8 +537,8 @@
       "country": "georgia",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -457,8 +547,8 @@
       "country": "georgia",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -467,8 +557,8 @@
       "country": "georgia",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -477,8 +567,38 @@
       "country": "georgia",
       "type": "tour",
       "tier": "D",
-      "lastVerified": "2026-10-03",
-      "nextReview": "2027-01-01",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "tour:georgia-in-10-days-where-every-corner-has-a-story-and-every-meal-is-a-celebration",
+      "path": "/private-tours/georgia-in-10-days-where-every-corner-has-a-story-and-every-meal-is-a-celebration",
+      "country": "georgia",
+      "type": "tour",
+      "tier": "D",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "tour:12-day-ultimate-georgia-adventure-tour-tbilisi-kazbegi-mestia-kutaisi-batumi",
+      "path": "/private-tours/12-day-ultimate-georgia-adventure-tour-tbilisi-kazbegi-mestia-kutaisi-batumi",
+      "country": "georgia",
+      "type": "tour",
+      "tier": "D",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
+    },
+    {
+      "id": "tour:ultimate-15-day-georgia-tour-from-tbilisi-to-svaneti--wine-culture-and-natural-beauty",
+      "path": "/private-tours/ultimate-15-day-georgia-tour-from-tbilisi-to-svaneti--wine-culture-and-natural-beauty",
+      "country": "georgia",
+      "type": "tour",
+      "tier": "D",
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
       "state": "OK"
     },
     {
@@ -487,9 +607,9 @@
       "country": "caucasus",
       "type": "directory",
       "tier": "D",
-      "lastVerified": null,
-      "nextReview": null,
-      "state": "NEVER VERIFIED"
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
     },
     {
       "id": "data:shuttleData",
@@ -497,9 +617,9 @@
       "country": "georgia",
       "type": "service",
       "tier": "D",
-      "lastVerified": null,
-      "nextReview": null,
-      "state": "NEVER VERIFIED"
+      "lastVerified": "2026-12-31",
+      "nextReview": "2027-03-31",
+      "state": "OK"
     }
   ],
   "problems": []

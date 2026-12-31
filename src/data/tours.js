@@ -3456,7 +3456,7 @@ export const tours = [
       },
       {
         "title": "Day 5: Batumi – Tbilisi (Train)",
-        "content": "<p>Check out of your hotel by 12:00 p.m. At 16:00 you'll be transferred to Batumi Railway Station for the 16:50 train to Tbilisi — a scenic ride of about four hours across the country, arriving at 20:50, where your five-day journey comes to an end.</p><ul><li>Check out of the hotel by 12:00 p.m. and transfer to Batumi Railway Station at 16:00;</li><li>Train from Batumi to Tbilisi (16:50–20:50), arriving in Tbilisi at the end of the tour.</li><li><strong>Train ride:</strong> 4 hours</li></ul>"
+        "content": "<p>Check out of your hotel by 12:00 p.m. At 16:00 you'll be transferred to Batumi Railway Station for the 17:00 train to Tbilisi — a scenic ride of about four hours across the country, arriving at 21:00, where your five-day journey comes to an end.</p><ul><li>Check out of the hotel by 12:00 p.m. and transfer to Batumi Railway Station at 16:00;</li><li>Train from Batumi to Tbilisi (17:00–21:00), arriving in Tbilisi at the end of the tour.</li><li><strong>Train ride:</strong> 4 hours</li></ul>"
       }
     ],
     "accommodations": [
@@ -15956,7 +15956,7 @@ export const tours = [
       },
       {
         "title": "Day 6: Batumi – Tbilisi (Train)",
-        "content": "<p>Check out of your hotel by 12:00 p.m. At 16:00 you'll be transferred to Batumi Railway Station for the 16:50 train to Tbilisi — a scenic ride of about four hours across the country, arriving at 20:50. On arrival, you'll be transferred to your hotel for the night.</p><ul><li>Check out of the hotel by 12:00 p.m.;</li><li>Transfer to Batumi Railway Station at 16:00;</li><li>Train from Batumi to Tbilisi (16:50–20:50);</li><li>Transfer to your hotel on arrival;</li><li>Overnight stay in Tbilisi.</li><li><strong>Train ride:</strong> 4 hours</li></ul>"
+        "content": "<p>Check out of your hotel by 12:00 p.m. At 16:00 you'll be transferred to Batumi Railway Station for the 17:00 train to Tbilisi — a scenic ride of about four hours across the country, arriving at 21:00. On arrival, you'll be transferred to your hotel for the night.</p><ul><li>Check out of the hotel by 12:00 p.m.;</li><li>Transfer to Batumi Railway Station at 16:00;</li><li>Train from Batumi to Tbilisi (17:00–21:00);</li><li>Transfer to your hotel on arrival;</li><li>Overnight stay in Tbilisi.</li><li><strong>Train ride:</strong> 4 hours</li></ul>"
       },
       {
         "title": "Day 7: Tbilisi City Tour",
@@ -18949,7 +18949,7 @@ export const tours = [
       },
       {
         "title": "Day 7: Batumi – Tbilisi (Train)",
-        "content": "<p>Check out of your hotel by 12:00 p.m. At 16:00 you'll be transferred to Batumi Railway Station for the 16:50 train to Tbilisi — a scenic ride of about four hours across the country, arriving at 20:50. On arrival, you'll be transferred to your hotel for the night.</p><ul><li>Check out of the hotel by 12:00 p.m.;</li><li>Transfer to Batumi Railway Station at 16:00;</li><li>Train from Batumi to Tbilisi (16:50–20:50);</li><li>Transfer to your hotel on arrival;</li><li>Overnight stay in Tbilisi.</li><li><strong>Train ride:</strong> 4 hours</li></ul>"
+        "content": "<p>Check out of your hotel by 12:00 p.m. At 16:00 you'll be transferred to Batumi Railway Station for the 17:00 train to Tbilisi — a scenic ride of about four hours across the country, arriving at 21:00. On arrival, you'll be transferred to your hotel for the night.</p><ul><li>Check out of the hotel by 12:00 p.m.;</li><li>Transfer to Batumi Railway Station at 16:00;</li><li>Train from Batumi to Tbilisi (17:00–21:00);</li><li>Transfer to your hotel on arrival;</li><li>Overnight stay in Tbilisi.</li><li><strong>Train ride:</strong> 4 hours</li></ul>"
       },
       {
         "title": "Day 8: Tbilisi City Tour",
@@ -22011,7 +22011,7 @@ export const tours = [
       },
       {
         "title": "Day 19: Batumi – Tbilisi (Train)",
-        "content": "<p>Check out of your hotel by 12:00 p.m. At 16:00 you'll be transferred to Batumi Railway Station for the 16:50 train to Tbilisi — a scenic ride of about four hours across the country, arriving at 20:50. On arrival, you'll be transferred to your hotel for the night.</p><ul><li>Check out of the hotel by 12:00 p.m.;</li><li>Transfer to Batumi Railway Station at 16:00;</li><li>Train from Batumi to Tbilisi (16:50–20:50);</li><li>Transfer to your hotel on arrival;</li><li>Overnight stay in Tbilisi.</li><li><strong>Train ride:</strong> 4 hours</li></ul>"
+        "content": "<p>Check out of your hotel by 12:00 p.m. At 16:00 you'll be transferred to Batumi Railway Station for the 17:00 train to Tbilisi — a scenic ride of about four hours across the country, arriving at 21:00. On arrival, you'll be transferred to your hotel for the night.</p><ul><li>Check out of the hotel by 12:00 p.m.;</li><li>Transfer to Batumi Railway Station at 16:00;</li><li>Train from Batumi to Tbilisi (17:00–21:00);</li><li>Transfer to your hotel on arrival;</li><li>Overnight stay in Tbilisi.</li><li><strong>Train ride:</strong> 4 hours</li></ul>"
       },
       {
         "title": "Day 20: Departure from Tbilisi",
@@ -28698,7 +28698,7 @@ export const tours = [
       },
       {
         "title": "Day 8: Borjomi – Khertvisi Fortress – Vardzia – Akhaltsikhe – Rabati Castle – Borjomi",
-        "content": "<p>A day trip south into the dry canyon of the Mtkvari. On the way you stop at Khertvisi, one of Georgia’s oldest fortresses, on a rock where two rivers meet. Vardzia is a cave monastery cut into a cliff in the 12th century under Queen Tamar, once with hundreds of rooms, chapels and tunnels on several levels, and the Church of the Dormition with its royal frescoes. On the way back you visit Rabati Castle in Akhaltsikhe, a large restored fortress where a mosque and a church stand within the same walls, before returning to Borjomi.</p><ul><li>Short stop at Khertvisi Fortress;</li><li>Explore the cave monastery of Vardzia;</li><li>Visit Rabati Castle in Akhaltsikhe;</li><li>Overnight stay in Borjomi.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 4 hours</li></ul>"
+        "content": "<p>A day trip south into the dry canyon of the Mtkvari. On the way you stop at Khertvisi, one of Georgia’s oldest fortresses, on a rock where two rivers meet. Vardzia is a cave monastery cut into a cliff in the 12th century under Queen Tamar, once with hundreds of rooms, chapels and tunnels on several levels, and the Church of the Dormition with its royal frescoes. Access to parts of Vardzia can change after rockfalls; we check the current access before departure, and your guide adjusts the visit if a section is closed. On the way back you visit Rabati Castle in Akhaltsikhe, a large restored fortress where a mosque and a church stand within the same walls, before returning to Borjomi.</p><ul><li>Short stop at Khertvisi Fortress;</li><li>Explore the cave monastery of Vardzia;</li><li>Visit Rabati Castle in Akhaltsikhe;</li><li>Overnight stay in Borjomi.</li><li><strong>Duration of the tour:</strong> 8-9 hours</li><li><strong>Driving duration:</strong> 4 hours</li></ul>"
       },
       {
         "title": "Day 9: Borjomi – Chronicles of Georgia – Tbilisi",
